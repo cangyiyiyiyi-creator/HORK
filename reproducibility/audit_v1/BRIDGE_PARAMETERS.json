@@ -1,0 +1,78 @@
+[
+  {
+    "region": "ncp",
+    "years": [
+      2022,
+      2023
+    ],
+    "fit_days": 726,
+    "bridge_beta": [
+      0.25700018815217524,
+      0.44246004751414575,
+      0.6612387010264363
+    ],
+    "climate_bridge_beta": [
+      0.0022145358182963067,
+      0.9859879754509668
+    ],
+    "exact_sampled_pixel_count": null,
+    "max_pixels_per_day": 128
+  },
+  {
+    "region": "yrd",
+    "years": [
+      2022,
+      2023
+    ],
+    "fit_days": 726,
+    "bridge_beta": [
+      0.2009230198838574,
+      0.2763279935839768,
+      0.7001515327623491
+    ],
+    "climate_bridge_beta": [
+      0.005534439710301783,
+      0.9753007776364359
+    ],
+    "exact_sampled_pixel_count": null,
+    "max_pixels_per_day": 128
+  },
+  {
+    "region": "scb",
+    "years": [
+      2022,
+      2023
+    ],
+    "fit_days": 726,
+    "bridge_beta": [
+      0.09110676767707164,
+      0.11601821573490878,
+      0.9162488211680999
+    ],
+    "climate_bridge_beta": [
+      0.010367648147823738,
+      0.9963907120783159
+    ],
+    "exact_sampled_pixel_count": null,
+    "max_pixels_per_day": 128
+  },
+  {
+    "region": "nw_ganning",
+    "years": [
+      2022,
+      2023
+    ],
+    "fit_days": 727,
+    "bridge_beta": [
+      0.19800543763858255,
+      0.37397319651134947,
+      0.7893163506458776
+    ],
+    "climate_bridge_beta": [
+      -0.007350602453131343,
+      0.9956328780239547
+    ],
+    "exact_sampled_pixel_count": null,
+    "max_pixels_per_day": 128
+  }
+]

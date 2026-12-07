@@ -1,0 +1,94 @@
+{
+  "version": "observation-aware-v4-20261003",
+  "target": "tropospheric_NO2_column",
+  "legacy_source_warning": "IQR no2_total_column is mislabeled; verify values against native L2",
+  "training_years": [
+    2021,
+    2022,
+    2023
+  ],
+  "development_year": 2024,
+  "development_regions": [
+    "ncp",
+    "yrd",
+    "scb"
+  ],
+  "external_calibration_dates": [
+    "20230107",
+    "20230207",
+    "20230307",
+    "20230407",
+    "20230507",
+    "20230607",
+    "20230707",
+    "20230807",
+    "20230907",
+    "20231007",
+    "20231107",
+    "20231207"
+  ],
+  "external_development_dates": [
+    "20240107",
+    "20240207",
+    "20240307",
+    "20240407",
+    "20240507",
+    "20240607",
+    "20240707",
+    "20240807",
+    "20240907",
+    "20241007",
+    "20241107",
+    "20241207"
+  ],
+  "external_locked_dates": [
+    "20240121",
+    "20240221",
+    "20240321",
+    "20240421",
+    "20240521",
+    "20240621",
+    "20240721",
+    "20240821",
+    "20240921",
+    "20241021",
+    "20241121",
+    "20241221"
+  ],
+  "previously_viewed_external_dates": [
+    "20240315",
+    "20240615",
+    "20240915"
+  ],
+  "gems_pilot_time_utc": "0545",
+  "gems_time_warning": "Fixed scan time is for acquisition pilot; final L2 comparisons need pixel-time matching",
+  "locked_spatial_region": {
+    "key": "fenwei",
+    "name": "Fenwei Plain bounding rectangle",
+    "lat_min": 33.5,
+    "lat_max": 36.5,
+    "lon_min": 106.5,
+    "lon_max": 111.5,
+    "role": "unscored_new_spatial_region",
+    "selection_reason": "Non-overlapping with all four old regions; chosen geographically, before model metrics"
+  },
+  "not_blind": [
+    "2025",
+    "prd",
+    "2024 development TROPOMI labels"
+  ],
+  "test_scope": "External-date holdout is independent sensor evidence, not a pristine temporal TROPOMI test",
+  "calibration_rule": "Fit sensor alignment using 2023 only; choose calibration with within-2023 date-block validation",
+  "insufficient_support_rule": "Report missing and low-overlap strata explicitly; no replacement dates chosen by score",
+  "final_rule": "Freeze model, preprocessing, calibration and selection code hashes before any locked scores",
+  "method_priorities": [
+    "native footprint observation operator and uncertainty",
+    "independent sensor alignment and selection support",
+    "support-conditioned calibrated uncertainty before further fusion changes"
+  ],
+  "user_method_adaptation": {
+    "UniformFusion": "source reliability constrained by measured observation support",
+    "MCB": "predefined difficult regimes and worst-group reporting; no automatic reuse of failed loss"
+  },
+  "scope_limit": "2021-2025 data only; no claim of all-cloud truth from clear-sky GEMS overlap"
+}

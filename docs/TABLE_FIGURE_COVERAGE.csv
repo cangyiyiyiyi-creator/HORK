@@ -1,0 +1,19 @@
+﻿item,subject,status,scope
+Table1,symbols,editorial,no new numeric computation
+Table2,nine method contrasts,PARTIAL,HOKR vs strong point estimates checked; other contrasts and Holm not rerun
+Table3,main absolute macro,PASS,six pairs recomputed from saved per-case scores
+Table4,VarNet/OI,PENDING,final corrected archive located; not replayed here
+Table5,mask-aware baselines,PENDING,436 membership and source metrics located; no pixel replay
+Table6,solver/reliability,PENDING,archived comparison family; no interval replay
+Table7,R3 layouts,METADATA_PASS,1010 masks hashed; H and T counts exported; macro not rerun
+Table8,connectivity gradient,POINTS_PASS,all ten rounded gains and counts checked; per-bin intervals remain absent
+Table9,seed0 mechanism,PENDING,archived results; no new fitting or inference
+Table10,Ganning transfer,METADATA_PASS,665 cases and bridge coefficients; intervals not rerun
+Table11,2026 H1,POINTS_PASS,three macro pairs and 1028-to-1027 reconciliation; intervals not rerun
+Table12,conditional fusion,PENDING,actual folds audited; thresholds not refit; last-fold scalar provenance noted
+Figure1,workflow,editorial,requires final artwork inspection
+Figure2,two main contrasts,PARTIAL,main HOKR/strong inputs rebuilt; CAMS/climate and plotting not rerun
+Figure3,216 cells,DATA_PASS,216 cells rebuilt exactly; plot not rerendered
+Figure4,mechanism,PENDING,source archived; not rerendered
+Figure5,R3,PENDING,masks verified; plot not rerendered
+Figure6,Ganning,PENDING,source archived; not rerendered

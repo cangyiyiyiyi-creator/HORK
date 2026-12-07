@@ -1,0 +1,24 @@
+{
+  "arm": "unet_coords",
+  "seed": 0,
+  "max_steps": 7200,
+  "actual_steps": 7200,
+  "selected_step": 5600,
+  "macro_mae": 0.12421742001830242,
+  "last_macro_mae": 0.12473350180626556,
+  "regions": {
+    "ncp": 0.08886017419022063,
+    "yrd": 0.11214431012666905,
+    "scb": 0.1716477757380176
+  },
+  "parameters": 526250,
+  "seconds": 244.91095701401355,
+  "train_cases": 1861,
+  "dev_cases": 903,
+  "checkpoint_sha256": "96c7e46c01599ed6ded5601fde689698ef38fc383458a51e86daba7bc8efc6ce",
+  "reused_from": "RESEARCH/runs/q1_unet_same_information_unet_coords_s0_v2",
+  "reuse_note": "verified archive seed-0 strong U-Net; exact replay, not retrained",
+  "freeze_sha256": "8d068f2c368790996e42ed7ea1bf8acad789da1ddda0fe4550866025ff14aa2f",
+  "no_2025": true,
+  "freeze_update_note": "report bootstrap null-shape fix; training/data/loss/scoring unchanged"
+}

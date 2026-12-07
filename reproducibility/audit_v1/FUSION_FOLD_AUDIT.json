@@ -1,0 +1,12 @@
+{
+  "fold_unit": "entire region-month cell",
+  "fold_counts": {
+    "0": 215,
+    "1": 221
+  },
+  "dates_in_both_folds": [],
+  "n_dates_in_both_folds": 0,
+  "scales_saved": "info[F7] is overwritten each fold; JSON retains only final fold scale",
+  "external_scale": 0.06067332625389099,
+  "interpretation": "does not establish independent date-grouped cross-fitting"
+}

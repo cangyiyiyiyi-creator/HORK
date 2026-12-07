@@ -1,0 +1,28 @@
+{
+  "arm": "cams_fit",
+  "seed": 0,
+  "max_steps": 2400,
+  "actual_steps": 2400,
+  "selected_step": 1400,
+  "macro_mae": 0.12147417211302969,
+  "last_macro_mae": 0.1215318725008591,
+  "regions": {
+    "ncp": 0.08744160934584315,
+    "yrd": 0.1084019142617032,
+    "scb": 0.16857899273154273
+  },
+  "parameters_trainable": 4874,
+  "parameters_effectively_active": 4874,
+  "teacher_frozen": true,
+  "teacher_sha256": "1da3a3234bdac18e35edae8482c0b44113a337303662cbc3eeae4560c9f29e64",
+  "seed_cache_sha256": "09f2ba44bde42237da9fb23c65638df59b849765374dc36ad29c8806ada85db4",
+  "checkpoint_sha256": "deef94df473eb725e5efa5bed6c3e43763dec7898870b521808f05e2699fbd52",
+  "last_checkpoint_sha256": "446e8c01abc7c1baaede5aec35318bc78201a8815632ef5c284fa504621f6d79",
+  "source_freeze": "9e6da5b8a6fe23adf095b2361d7697709ae322b4d852ad3b88befd567ffff50d",
+  "reused_from": "RESEARCH/runs/q1_ccl_cams_insample_s0_v1",
+  "reuse_note": "verified archive seed-0 corrector on the exact seed-0 cache",
+  "loss": "hidden+insample",
+  "seconds": 51.64659712498542,
+  "no_2025": true,
+  "freeze_update_note": "report bootstrap null-shape fix; training/data/loss/scoring unchanged"
+}

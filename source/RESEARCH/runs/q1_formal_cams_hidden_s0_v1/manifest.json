@@ -1,0 +1,28 @@
+{
+  "arm": "cams_hidden",
+  "seed": 0,
+  "max_steps": 2400,
+  "actual_steps": 2400,
+  "selected_step": 1600,
+  "macro_mae": 0.12119724843976694,
+  "last_macro_mae": 0.1212149783739654,
+  "regions": {
+    "ncp": 0.08714118575449352,
+    "yrd": 0.10789194177829294,
+    "scb": 0.1685586177865144
+  },
+  "parameters_trainable": 4884,
+  "parameters_effectively_active": 4884,
+  "teacher_frozen": true,
+  "teacher_sha256": "1da3a3234bdac18e35edae8482c0b44113a337303662cbc3eeae4560c9f29e64",
+  "seed_cache_sha256": "09f2ba44bde42237da9fb23c65638df59b849765374dc36ad29c8806ada85db4",
+  "checkpoint_sha256": "3149c4a6dfe0da8a7d01ecc933befb0ed88c7ea5f1ab3a305f0dd7b003a8984b",
+  "last_checkpoint_sha256": "dc4efabdf2763bb5ef5278099cccaf447f237cd630e311f8ad4ccba6aacdd5d2",
+  "source_freeze": "9e6da5b8a6fe23adf095b2361d7697709ae322b4d852ad3b88befd567ffff50d",
+  "reused_from": "RESEARCH/runs/q1_hierarchical_kernel_cams_noaux_s0_v1",
+  "reuse_note": "verified archive seed-0 corrector on the exact seed-0 cache",
+  "loss": "hidden",
+  "seconds": 64.1515294330311,
+  "no_2025": true,
+  "freeze_update_note": "report bootstrap null-shape fix; training/data/loss/scoring unchanged"
+}

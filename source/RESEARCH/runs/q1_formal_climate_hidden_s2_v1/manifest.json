@@ -1,0 +1,31 @@
+{
+  "arm": "climate_hidden",
+  "seed": 2,
+  "max_steps": 2400,
+  "actual_steps": 2400,
+  "selected_step": 2200,
+  "early_stopping": false,
+  "stop_reason": "fixed_budget_cap",
+  "validation_opportunities": 13,
+  "macro_mae": 0.12183263579114394,
+  "last_macro_mae": 0.12267190952922159,
+  "regions": {
+    "ncp": 0.08752295257765896,
+    "yrd": 0.10934722552855664,
+    "scb": 0.16862772926721617
+  },
+  "parameters_trainable": 4884,
+  "parameters_effectively_active": 4884,
+  "teacher_frozen": true,
+  "teacher_sha256": "4196abeffb8d603ac95d64088a4fd50bcf7fde97b0790c73a3374c88a8daa701",
+  "seed_cache_sha256": "bfd9b6ced13e65d1c82e577d5be2a385335280d9ffdbf5e0f10c9dcc372f9b4f",
+  "checkpoint_sha256": "91566baa80e07709df5c33f1dc9a72ee738ea28c158c2a0a3485949937ade968",
+  "last_checkpoint_sha256": "96bd00900e7643162a5ab013e538c864ae3e88b3f513f570a1a33eba3b15ef7c",
+  "source_freeze": "9e6da5b8a6fe23adf095b2361d7697709ae322b4d852ad3b88befd567ffff50d",
+  "seconds": 63.52331810002215,
+  "base_checkpoint_sha256": "4196abeffb8d603ac95d64088a4fd50bcf7fde97b0790c73a3374c88a8daa701",
+  "loss": "hidden",
+  "train_cases": 1861,
+  "dev_cases": 903,
+  "no_2025": true
+}

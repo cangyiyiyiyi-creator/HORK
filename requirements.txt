@@ -1,0 +1,11 @@
+# Versions from the 2026-12-07 packaging/import-check environment.
+# These are not a recovered historical training lock.
+# Install a suitable PyTorch CPU/CUDA wheel for the target machine.
+numpy==1.26.4
+scipy==1.13.1
+torch==2.8.0
+netCDF4==1.7.2
+xarray==2024.7.0
+pandas==2.3.3
+matplotlib==3.9.4
+scikit-learn==1.6.1

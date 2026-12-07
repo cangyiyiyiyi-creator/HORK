@@ -1,0 +1,11 @@
+﻿experiment,year,records,logical_cases,dates,future_donor_records,donor_other_year,seeds,scoring,checkpoints,purpose
+train,2022,906,906,360,430,0,0;1;2,training masked-pixel L1,formal backbone4800/strong7200/corrector2400; selected assets ledger,shared parameters and statistics
+train,2023,955,955,362,456,0,0;1;2,training masked-pixel L1,formal backbone4800/strong7200/corrector2400; selected assets ledger,shared parameters and statistics
+dev2024_main,2024,903,903,347,400,0,0;1;2,36 region-month equal macro,FROZEN_ASSET_LEDGER.csv,development and selected checkpoints
+eval2025_main,2025,941,941,362,430,0,0;1;2,36 region-month equal macro,same frozen selected checkpoints,fixed-model descriptive evaluation
+fusion_dev2024,2024,436,436,242,215,0,0,case-equal; fold0=215 fold1=221,HOKR_s0 selected1600; L1/NLL last7200,NCP231/YRD205 only; 903 intersect safe647
+R3,2024,476,238,137,246,0,0;1;2,fixed paired T; own region-month weights,same formal selected; see FREEZE_R3_HOKR,layout pressure; two layouts per logical case
+R3,2025,534,267,134,246,0,0;1;2,fixed paired T; own region-month weights,same formal selected; see FREEZE_R3_HOKR,layout pressure; two layouts per logical case
+ganning_transfer,2024,323,323,323,187,0,0;1;2,12-month equal macro,same formal selected; local 2022-2023 bridge,frozen neural model transfer
+ganning_transfer,2025,342,342,342,157,0,0;1;2,12-month equal macro,same formal selected; local 2022-2023 bridge,frozen neural model transfer
+author2026H1,2026,1027,1027,174,480,0,0;1;2,18 region-month equal macro,same formal selected,1028 frozen; 1027 scored; 174 dates

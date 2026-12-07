@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07",
+  "source_copy_sha_checks": 235,
+  "source_copy_sha_mismatches": 0,
+  "python_syntax_checks": 110,
+  "credential_pattern_findings": [],
+  "hardcoded_path_occurrences": 5,
+  "binary_observations_or_weights_included": false,
+  "original_scientific_source_modified": false,
+  "new_training_or_inference": false,
+  "core_saved_error_reaggregation_checks": 967,
+  "core_saved_error_reaggregation_passed": true,
+  "model_parameter_count_check_passed": true,
+  "model_variants_checked": 11,
+  "repository": "https://github.com/cangyiyiyiyi-creator/HORK"
+}

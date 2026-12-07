@@ -1,0 +1,9 @@
+{
+  "expected_physical_summary.json": "7f655dc462d230f5240660c995658c5c4e970ba1e119f88ca4816035fc0b85f7",
+  "rows_2026.json": "9f1123d08d63b3e8991a450b059ef5eb75621a02e094837facbcd54c3f208df8",
+  "all_formal_macro_scores.csv": "7c085d2b49f5c5fdc3437ec957b56a23402a8434de5b0fd5f9b050623e158c3d",
+  "expected_2026.json": "009624213e63c4b159811b921172d4ef7a2fc21b945029f2430aedca501a6d8d",
+  "figure3_all_216_cells.csv": "9bac12851649ab3b3d8e688dd1ff9c4a94ba83d01ca2676c285aa4cac8c52353",
+  "physical_all_case_metrics.json": "ddbd28b1b2d53e1d6fd033b6c340d0d6309da7c76b77116438348493cb45a33f",
+  "paired_case_scores.csv": "1a4d65c8040ad1fbb838771350046a05ab11b6f61da91c239ab4af2e25b828d0"
+}

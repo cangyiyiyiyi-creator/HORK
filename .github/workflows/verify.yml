@@ -1,0 +1,12 @@
+name: Verify HOKR materials
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  saved-results:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -B scripts/verify_release.py
+      - run: python -B reproduce_core_tables.py --audit reproducibility/audit_v1 --out outputs/core_v1

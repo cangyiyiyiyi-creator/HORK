@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-07",
+  "role": "packaging_and_model_import_check_not_historical_training_lock",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "torch": "2.8.0+cu128",
+    "netCDF4": "1.7.2",
+    "xarray": "2024.7.0",
+    "pandas": "2.3.3",
+    "matplotlib": "3.9.4",
+    "scikit-learn": "1.6.1"
+  }
+}

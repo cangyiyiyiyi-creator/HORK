@@ -1,0 +1,32 @@
+{
+  "arm": "satellite_fine",
+  "seed": 2,
+  "max_steps": 2400,
+  "actual_steps": 2400,
+  "selected_step": 400,
+  "early_stopping": false,
+  "stop_reason": "fixed_budget_cap",
+  "validation_opportunities": 13,
+  "macro_mae": 0.12321764279211976,
+  "last_macro_mae": 0.12401805584783403,
+  "regions": {
+    "ncp": 0.08815760340059559,
+    "yrd": 0.11212238835034151,
+    "scb": 0.1693729366254222
+  },
+  "parameters_trainable": 3857,
+  "parameters_effectively_active": 3857,
+  "teacher_frozen": true,
+  "teacher_sha256": "4196abeffb8d603ac95d64088a4fd50bcf7fde97b0790c73a3374c88a8daa701",
+  "seed_cache_sha256": "bfd9b6ced13e65d1c82e577d5be2a385335280d9ffdbf5e0f10c9dcc372f9b4f",
+  "checkpoint_sha256": "37d55125b0ae1cddbd3cbe9c9ca7f848d3a41312c9517d33a4376bf5c5f92a07",
+  "last_checkpoint_sha256": "ab8767418c6ef38286be0e692bd5ef06552de34a51a1f23616a1e91ecaa27cf1",
+  "source_freeze": "9e6da5b8a6fe23adf095b2361d7697709ae322b4d852ad3b88befd567ffff50d",
+  "seconds": 25.62194331502542,
+  "base_checkpoint_sha256": "4196abeffb8d603ac95d64088a4fd50bcf7fde97b0790c73a3374c88a8daa701",
+  "loss": "hidden",
+  "train_cases": 1861,
+  "dev_cases": 903,
+  "no_2025": true,
+  "freeze_update_note": "report bootstrap null-shape fix; training/data/loss/scoring unchanged"
+}

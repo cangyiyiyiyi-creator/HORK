@@ -1,0 +1,76 @@
+{
+ "region": "nw_ganning",
+ "bridge_beta": [
+  0.19800543763858255,
+  0.37397319651134947,
+  0.7893163506458776
+ ],
+ "climate_bridge_beta": [
+  -0.007350602453131343,
+  0.9956328780239547
+ ],
+ "bridge_train_years": [
+  2022,
+  2023
+ ],
+ "bridge_train_days": 727,
+ "case_index_sha256": "ab21ebdda2c6d61853d3a8704b53c31f0a7128d35a081c48184841e94df32a49",
+ "case_counts": {
+  "2024": 323,
+  "2025": 342
+ },
+ "included_months": {
+  "2024": [
+   "01",
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "07",
+   "08",
+   "09",
+   "10",
+   "11",
+   "12"
+  ],
+  "2025": [
+   "01",
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "07",
+   "08",
+   "09",
+   "10",
+   "11",
+   "12"
+  ]
+ },
+ "source_cache": {
+  "RESEARCH/data/q1_spatial_transfer_v2/nw_ganning/cloud.npy": "4a5934f1dc11bbb7820032ae82bf863a1643748cac4a48e3c9c71af5d7805080",
+  "RESEARCH/data/q1_spatial_transfer_v2/nw_ganning/count.npy": "043ce0b04887380a84e33f2dd792489d4e2742fe79d91112ee35ae81b876ad4c",
+  "RESEARCH/data/q1_spatial_transfer_v2/nw_ganning/dates.npy": "70a2e93647d20c3522db6c1d1d2220b984914a760fb52b8efb08b1211358d897",
+  "RESEARCH/data/q1_spatial_transfer_v2/nw_ganning/field_linear.npy": "138c1c1b32aeae3a89641486f7f2868abfc23b4887e4f76a2cb4896e3f9376d7",
+  "RESEARCH/data/q1_spatial_transfer_v2/nw_ganning/lat.npy": "e63a8753053c6cdcffbe4491c79717697064a5b211aed1204b139e4d525a70ec",
+  "RESEARCH/data/q1_spatial_transfer_v2/nw_ganning/lon.npy": "1071ab36f0a556126ece54d34d13ded6a4297f43cac9f3e302934f2107223a64",
+  "RESEARCH/data/q1_spatial_transfer_v2/nw_ganning/qa.npy": "626e4275e303982c3232c524428f55974614d7a84e12a68822ab594b2fe8ec90",
+  "RESEARCH/data/q1_spatial_transfer_v2/dates.npy": "70a2e93647d20c3522db6c1d1d2220b984914a760fb52b8efb08b1211358d897"
+ },
+ "dependencies": {
+  "selected_freeze_sha256": "b76895e6ccc8b1d029c808f6073ba98b5a1cdc083543a19cfc933bf04f259983",
+  "formal_source_freeze_sha256": "9e6da5b8a6fe23adf095b2361d7697709ae322b4d852ad3b88befd567ffff50d",
+  "evaluation_2025_source_freeze_sha256": "1908cfd644d08af8012fa1278924f61c2e7ca479a8b224d19c4f3610c7dbf8c9",
+  "multiyear_method_sha256": "523fdd4fccf1fd52a7114374f084ca031d447a03c8dac3c5dacce25d97c77fa7",
+  "train_multiyear_fusion_sha256": "fd849b417af61a9626b791b37d8a9b785d01d6761143f11017348a1db69d9a4a",
+  "adapter_v5_sha256": "777d289274a98297c90ed304149d08c4cfd12fff3e67b70dd40bc1cffdaebd27",
+  "prereg_sha256": "547687e5c386d60cdc0d4b3d9af98a0ae0789e73e27416f9336a4e273732b67e",
+  "freeze_script_sha256": "796f80963c9e5940105916873bc5e32bdff39c010e30cb305702ac24608a7ebb"
+ },
+ "disclosure": "frozen-model transfer using local 2022-2023 climatology and bridge coefficients; CAMS grid clips 6.26% of the region",
+ "no_training": true,
+ "embedded_protected_dates_used": false,
+ "ready_for_scoring": true
+}

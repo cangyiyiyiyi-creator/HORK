@@ -1,0 +1,24 @@
+{
+  "arm": "unet",
+  "seed": 0,
+  "max_steps": 4800,
+  "actual_steps": 4800,
+  "selected_step": 4600,
+  "macro_mae": 0.12491677893988007,
+  "last_macro_mae": 0.12615784025577606,
+  "regions": {
+    "ncp": 0.08847371523604247,
+    "yrd": 0.11435061539634887,
+    "scb": 0.17192600618724888
+  },
+  "parameters": 525818,
+  "seconds": 154.04952865699306,
+  "train_cases": 1861,
+  "dev_cases": 903,
+  "checkpoint_sha256": "1da3a3234bdac18e35edae8482c0b44113a337303662cbc3eeae4560c9f29e64",
+  "reused_from": "RESEARCH/runs/q1_cams_full_unet_s0_v1",
+  "reuse_note": "verified archive seed-0 backbone; exact replay, not retrained",
+  "freeze_sha256": "8d068f2c368790996e42ed7ea1bf8acad789da1ddda0fe4550866025ff14aa2f",
+  "no_2025": true,
+  "freeze_update_note": "report bootstrap null-shape fix; training/data/loss/scoring unchanged"
+}

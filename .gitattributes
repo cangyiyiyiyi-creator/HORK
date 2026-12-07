@@ -1,0 +1,2 @@
+# Preserve copied historical bytes, including original line endings, for SHA256.
+* -text

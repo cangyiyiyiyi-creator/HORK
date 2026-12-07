@@ -1,0 +1,99 @@
+{
+  "passed": true,
+  "checks": 967,
+  "failed_checks": [],
+  "max_difference_tolerance_1e12": 3.752553823233029e-14,
+  "positive_cells": 186,
+  "total_cells": 216,
+  "positive_case_seed_pairs": 3998,
+  "total_case_seed_pairs": 5532,
+  "main_results": [
+    {
+      "year": 2024,
+      "seed": 0,
+      "cases": 903,
+      "cells": 36,
+      "hokr_mae": 0.12119724843976695,
+      "strong_mae": 0.12421742001830244,
+      "gain_percent": 2.431359126675218
+    },
+    {
+      "year": 2024,
+      "seed": 1,
+      "cases": 903,
+      "cells": 36,
+      "hokr_mae": 0.12181501130266205,
+      "strong_mae": 0.12377750418804798,
+      "gain_percent": 1.5855004495844625
+    },
+    {
+      "year": 2024,
+      "seed": 2,
+      "cases": 903,
+      "cells": 36,
+      "hokr_mae": 0.12146727592235324,
+      "strong_mae": 0.12302861237638073,
+      "gain_percent": 1.2690840153922123
+    },
+    {
+      "year": 2025,
+      "seed": 0,
+      "cases": 941,
+      "cells": 36,
+      "hokr_mae": 0.12353287980705797,
+      "strong_mae": 0.12625655756039175,
+      "gain_percent": 2.157256467277728
+    },
+    {
+      "year": 2025,
+      "seed": 1,
+      "cases": 941,
+      "cells": 36,
+      "hokr_mae": 0.12351259616670442,
+      "strong_mae": 0.12629628615184216,
+      "gain_percent": 2.2040948866786123
+    },
+    {
+      "year": 2025,
+      "seed": 2,
+      "cases": 941,
+      "cells": 36,
+      "hokr_mae": 0.1232775817509829,
+      "strong_mae": 0.1254373692047861,
+      "gain_percent": 1.7218054456142025
+    }
+  ],
+  "author2026_results": [
+    {
+      "seed": 0,
+      "cases": 1027,
+      "dates": 174,
+      "cells": 18,
+      "hokr_mae": 0.12615882994998895,
+      "strong_mae": 0.1314404966909347,
+      "gain_percent": 4.018294874040909,
+      "high_cases": 35
+    },
+    {
+      "seed": 1,
+      "cases": 1027,
+      "dates": 174,
+      "cells": 18,
+      "hokr_mae": 0.12526625138213104,
+      "strong_mae": 0.13200991245530166,
+      "gain_percent": 5.108450530526647,
+      "high_cases": 35
+    },
+    {
+      "seed": 2,
+      "cases": 1027,
+      "dates": 174,
+      "cells": 18,
+      "hokr_mae": 0.12515139477396556,
+      "strong_mae": 0.12966973872969204,
+      "gain_percent": 3.4845014727340224,
+      "high_cases": 35
+    }
+  ],
+  "boundaries": "saved-error arithmetic only; no confidence intervals, complete table/figure reproduction or inference"
+}

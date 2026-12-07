@@ -1,0 +1,30 @@
+{
+  "arm": "unet_continue",
+  "seed": 2,
+  "max_steps": 2400,
+  "actual_steps": 2400,
+  "selected_step": 2400,
+  "early_stopping": false,
+  "stop_reason": "fixed_budget_cap",
+  "validation_opportunities": 13,
+  "macro_mae": 0.12351856780277526,
+  "last_macro_mae": 0.12351856780277526,
+  "regions": {
+    "ncp": 0.0886019095786797,
+    "yrd": 0.11173330495726748,
+    "scb": 0.17022048887237862
+  },
+  "parameters": 525818,
+  "seconds": 96.55670638603624,
+  "freeze_sha256": "8d068f2c368790996e42ed7ea1bf8acad789da1ddda0fe4550866025ff14aa2f",
+  "checkpoint_sha256": "ab8146b4f84b0183f93e3d51a1bb69e41374ece517cdd0c9117324ccba6cce67",
+  "last_checkpoint_sha256": "ab8146b4f84b0183f93e3d51a1bb69e41374ece517cdd0c9117324ccba6cce67",
+  "base_checkpoint_sha256": "4196abeffb8d603ac95d64088a4fd50bcf7fde97b0790c73a3374c88a8daa701",
+  "base_selected_step": 4200,
+  "base_macro_mae": 0.1245263710675563,
+  "total_optimization_budget": 7200,
+  "train_cases": 1861,
+  "dev_cases": 903,
+  "no_2025": true,
+  "freeze_update_note": "report bootstrap null-shape fix; training/data/loss/scoring unchanged"
+}

@@ -1,0 +1,30 @@
+{
+  "arm": "unet_continue",
+  "seed": 0,
+  "max_steps": 2400,
+  "actual_steps": 2400,
+  "selected_step": 1800,
+  "early_stopping": false,
+  "stop_reason": "fixed_budget_cap",
+  "validation_opportunities": 13,
+  "macro_mae": 0.12403629566855374,
+  "last_macro_mae": 0.12493375751950397,
+  "regions": {
+    "ncp": 0.08872584160279924,
+    "yrd": 0.11292961278199071,
+    "scb": 0.17045343262087134
+  },
+  "parameters": 525818,
+  "seconds": 91.17216974700568,
+  "freeze_sha256": "8d068f2c368790996e42ed7ea1bf8acad789da1ddda0fe4550866025ff14aa2f",
+  "checkpoint_sha256": "51d5058808284788555382f11dbb9010788980c375923cb60b1f5c647ab3256f",
+  "last_checkpoint_sha256": "fbb498bf70b1acaef6ee650702889f24a64c6e6f97e78713aca20e029263783f",
+  "base_checkpoint_sha256": "1da3a3234bdac18e35edae8482c0b44113a337303662cbc3eeae4560c9f29e64",
+  "base_selected_step": 4600,
+  "base_macro_mae": 0.12491677893988007,
+  "total_optimization_budget": 7200,
+  "train_cases": 1861,
+  "dev_cases": 903,
+  "no_2025": true,
+  "freeze_update_note": "report bootstrap null-shape fix; training/data/loss/scoring unchanged"
+}
