@@ -30,8 +30,8 @@ import torch.nn.functional as F  # noqa: E402
 P = Path(__file__).resolve().parent
 ROOT = next(x for x in P.parents if (x / 'research_v3').is_dir())
 SWJ = ROOT / 'RESEARCH/codex_mainline_v1_20261101/SWJ_NORMAL_SEED0_V1_20261102'
-sys.path.insert(0, str(SWJ))
-import run as cache  # noqa: E402
+sys.path.insert(0, str(P))
+import gapfill_cache as cache  # noqa: E402
 
 STEPS = 2400
 BATCH = 4
@@ -122,7 +122,7 @@ def support(case):
     keep = case['keep'].astype(bool)
     h, w = keep.shape[-2:]
     with torch.no_grad():
-        basis = cache.HOKRSWJ._windows(h, w, 'cuda', torch.float32)
+        basis = cache.gaussian_windows(h, w, 'cuda', torch.float32)
         mass = (basis * torch.from_numpy(keep.reshape(-1)).cuda()[None]).sum(1)
         return (basis * mass[:, None]).sum(0).reshape(1, h, w).cpu().numpy()
 

@@ -1,0 +1,40 @@
+{
+  "cache_functions_ast_identical": [
+    "sha",
+    "Store",
+    "batch",
+    "setup"
+  ],
+  "gaussian_window_exact_cpu_shapes": [
+    [
+      5,
+      7
+    ],
+    [
+      40,
+      40
+    ],
+    [
+      64,
+      80
+    ]
+  ],
+  "synthetic_cache_exact_keys": [
+    "climate_pair",
+    "features",
+    "keep",
+    "kernel_base",
+    "latent",
+    "miss",
+    "observed",
+    "p0",
+    "prior_cams",
+    "prior_climate",
+    "y"
+  ],
+  "f7_loop_ast_identical": true,
+  "synthetic_f7_predictions_exact": 8,
+  "final_fold_scale_exact": true,
+  "passed": true,
+  "real_data_scoring_or_inference": false
+}

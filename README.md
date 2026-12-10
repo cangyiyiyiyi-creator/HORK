@@ -6,6 +6,8 @@
 
 仓库：<https://github.com/cangyiyiyiyi-creator/HORK>（仓库名 HORK；方法名 HOKR）。
 
+2026-12-10 清理了 21 个旧替代模型、重复训练入口、旧汇总与演示文件。论文的正式 HOKR、主干、消融、对照和复算材料继续保留。HBP 的代码、权重与复现包在独立桌面目录中保留，本次清理未改动；具体范围见 [CODE_SCOPE_CN.md](docs/CODE_SCOPE_CN.md)。
+
 ## 直接运行：复算已有结果
 
 在本目录打开终端，使用 Python 3.9 或更新版本执行：
@@ -47,7 +49,7 @@ python -B scripts/check_models.py
 | `source/RESEARCH/method_parallel_v1/q1_hokr_mechanism_v1_20261020/` | 机制消融 |
 | `source/RESEARCH/method_parallel_v1/q1_gansu_transfer_v1_20261021/` | 甘宁迁移脚本与冻结名单 |
 | `source/RESEARCH/method_parallel_v1/q1_external_baselines_v4_20261020/` | 变分网络与最优插值的 NO₂ 适配实现及出处 |
-| `source/RESEARCH/innovation_loop_v4_20261104/E14_FUSION/` | 掩膜网络与 F7 分歧融合 |
+| `source/RESEARCH/innovation_loop_v4_20261104/E14_FUSION/` | 掩膜网络、独立缓存读取与 F7 分歧融合；2024 入口为 `fusion_f7.py` |
 | `source/research_v2/`、`source/research_v3/`、`source/fusion_kit/` | 以上实现导入的共享依赖；整个模块随原代码保留，不代表其中所有方法均用于本稿 |
 | `configs/` | 三种子归一化统计量、本次检查环境 |
 | `reproducibility/` | 样本名单、逐案例误差、掩膜元数据、资产和冻结核对表 |
@@ -58,7 +60,7 @@ python -B scripts/check_models.py
 
 本次交付是**源码与核心结果复算目录**。原始遥感数据、NPZ/NPY 输入缓存、模型权重和完整预测应通过单独的数据或模型发布渠道提供；本目录保留了它们的样本清单、路径、选中步数和 SHA256。具体需求见 [DATA_AND_ASSETS_CN.md](docs/DATA_AND_ASSETS_CN.md)。
 
-`source/` 保留历史目录关系与源码字节。历史训练入口依赖外部资产，部分旧工具还保留原机器路径；历史全仓冻结清单不等于本次源码子集的清单。因此请先完成资产恢复及路径迁移，再使用历史训练入口。当前已验证的独立入口是上面的核心结果复算和模型参数检查；未在本次发布中验证端到端重训和全部图表重放。
+`source/` 保留历史目录关系。正式 HOKR 核心与保留的历史来源文件维持原字节，掩膜对照依赖和 F7 从旧探针中单独提取，变更记录见 `provenance/CLEANUP_20261210.json`。历史训练入口依赖外部资产，部分旧工具还保留原机器路径；历史全仓冻结清单不等于本次源码子集的清单。因此请先完成资产恢复及路径迁移，再使用历史训练入口。当前已验证的独立入口是上面的核心结果复算和模型参数检查；未在本次发布中验证端到端重训和全部图表重放。
 
 重要口径：样本索引共有 6,844 条实验成员/布局记录，含重叠，不能当成独立样本总数；融合开发 436 例仅含 NCP/YRD，主开发 903 例为三区；F7 的 `0.06067332625389099` 是历史 JSON 最后保留折的尺度值。详细说明见 [MANUSCRIPT_INSERTS_CN.md](docs/MANUSCRIPT_INSERTS_CN.md)。
 

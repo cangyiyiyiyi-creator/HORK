@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-10",
+  "base_commit": "10a8daaaaebb0b286141c92d4df6c01b45d8f732",
+  "deleted_files": [
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_c3k_cams_s0_v1_20261019/model.py",
+      "sha256": "d0e29cfba9da8310b105120d4351382bf77c980d1ccf833949d55c0626b7dba0",
+      "bytes": 4573
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_c3k_cams_s0_v1_20261019/train.py",
+      "sha256": "6e69a425057a903933a0b5c658654c13ce209cfb745245cacbce0feee995f6fb",
+      "bytes": 5328
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_c3k_cams_s0_v1_20261019/pipeline.py",
+      "sha256": "924a0752b15c0a57dfe721da56984976ea25aa5b3e60c9da2f8034d0f20f1175",
+      "bytes": 1091
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_c3k_cams_s0_v1_20261019/report.py",
+      "sha256": "43c55aeff04988e7ad07a42ba5403fe3dd002a565c322e4bca03b9df15d8984f",
+      "bytes": 4489
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_c3k_cams_s0_v1_20261019/selftest.py",
+      "sha256": "7a39b8bb7e74f15c564bd5404863bc5a209a47d5265ad024e9fef9a687dd545a",
+      "bytes": 3700
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_fica_cams_s0_v1_20261019/model.py",
+      "sha256": "c284ba2099674ee692269e2d5720bdbbf12aa790edf10ab00718c0990e6e2ee6",
+      "bytes": 2174
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_fica_cams_s0_v1_20261019/train.py",
+      "sha256": "178ef3d9a35c70b7aaba2054bd213fa508198eccefe5892243d35430e130e78e",
+      "bytes": 5196
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_fica_cams_s0_v1_20261019/pipeline.py",
+      "sha256": "5bd20b621222946cba69ec90749f94d23a4a82722f5196f9611e8cc32101c439",
+      "bytes": 1082
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_fica_cams_s0_v1_20261019/report.py",
+      "sha256": "e838476b94d6bc39b7e52310543ac0d336a01f2807872b6531cfabb9135db483",
+      "bytes": 3944
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_fica_cams_s0_v1_20261019/selftest.py",
+      "sha256": "98d6f21753611e6f7d207b6f00d9d3b62a8611cc048db130ef7f61713fe75cb8",
+      "bytes": 2286
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_cams_coarse_adapter_s0_v1_20261019/model.py",
+      "sha256": "654595da227db9d67e36bc643a94b76f08ee2d31417c149aa732cc51660b4f29",
+      "bytes": 2403
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_cams_coarse_adapter_s0_v1_20261019/train.py",
+      "sha256": "503b8a960a80ce8080efc1e37927c32efada2070e0c58905d7ef7ced2afeb46b",
+      "bytes": 5001
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_cams_coarse_adapter_s0_v1_20261019/pipeline.py",
+      "sha256": "3b62e69a46adb7b9febc32094487ac9f9ade313582ac4199c502a920347eef67",
+      "bytes": 1694
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_cams_coarse_adapter_s0_v1_20261019/report.py",
+      "sha256": "75cbbc91890ae13cd6d11db8cf72b9ce274f5539981aa93df36a4c901b9ecae8",
+      "bytes": 4078
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_cams_coarse_adapter_s0_v1_20261019/selftest.py",
+      "sha256": "2b6a6eb766e3a3bd2543d170509d699968f5c2d92cdc632b075795676b5bcffe",
+      "bytes": 3659
+    },
+    {
+      "path": "source/RESEARCH/codex_mainline_v1_20261101/SWJ_NORMAL_SEED0_V1_20261102/model_swj.py",
+      "sha256": "09876f30d5ea92d9fa52b330796e91dbd9bbb6e5f935e612e5921b0fe115daba",
+      "bytes": 3775
+    },
+    {
+      "path": "source/RESEARCH/codex_mainline_v1_20261101/SWJ_NORMAL_SEED0_V1_20261102/run.py",
+      "sha256": "0495fa964b29a33c133c1235d4679b96dfd30b3337923a213425b6769b3dbb85",
+      "bytes": 11528
+    },
+    {
+      "path": "source/fusion_kit/demo.py",
+      "sha256": "a826758a8e6c507f00639111f2e9e7da20a247404cde0d5e85a604ca3b879178",
+      "bytes": 7200
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_r3_hokr_v1_20261020/report_r3.py",
+      "sha256": "b50f1ddab1a743150511e79cae7c6cc114dfb968d791121b4786e47897d0ebca",
+      "bytes": 6003
+    },
+    {
+      "path": "source/RESEARCH/method_parallel_v1/q1_r3_hokr_v1_20261020/report_r3_v2.py",
+      "sha256": "d9a9034de69f1e3a1067308a743d558bcdd90e5d60977dfad766d5ae3ce6c8f4",
+      "bytes": 5677
+    },
+    {
+      "path": "source/RESEARCH/innovation_loop_v4_20261104/E14_FUSION/fusion_probe_v4.py",
+      "sha256": "a2ab38a2cf3275724b443e0d794b7b63c675f117bed3c129c18446aa19157740",
+      "bytes": 8502
+    }
+  ],
+  "retained_methods": [
+    "HOKR",
+    "HBP (separate desktop packages; unchanged)"
+  ],
+  "reason": "remove obsolete alternative training/model code and superseded utilities; retain manuscript baselines and input dependencies",
+  "original_workspace_changed": false,
+  "f7_behavior": "same fold formula, opposite-fold q90, blend, last-fold info overwrite; output renamed to FUSION_F7_REPLAY.json",
+  "extractions": [
+    {
+      "new": "gapfill_cache.py",
+      "origin": [
+        "run.py:sha/Store/batch/setup/KEYS",
+        "model_swj.py:HOKRSWJ._windows"
+      ],
+      "purpose": "remove alternative SWJ model while retaining mask-network cache and support dependencies"
+    },
+    {
+      "new": "fusion_f7.py",
+      "origin": "fusion_probe_v4.py:F7",
+      "purpose": "retain manuscript fusion and remove F0/F5/F6 exploration"
+    }
+  ]
+}
