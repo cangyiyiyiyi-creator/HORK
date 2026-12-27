@@ -66,4 +66,4 @@ python -B scripts/check_models.py
 
 ## 上传 GitHub
 
-上传本目录中的文件和子目录即可，步骤见 [GITHUB_UPLOAD_CN.md](docs/GITHUB_UPLOAD_CN.md)。文件夹已包含 `.gitignore` 和完整性清单；原论文与大型二进制资产未放入源码目录。代码许可和第三方说明见 [LICENSE_STATUS.md](docs/LICENSE_STATUS.md)。
+上传本目录中的文件和子目录即可，步骤见 [GITHUB_UPLOAD_CN.md](docs/GITHUB_UPLOAD_CN.md)。文件夹已包含 `.gitignore` 和完整性清单；原论文与大型二进制资产未放入源码目录。代码采用 MIT License，许可范围和第三方说明见 [LICENSE](LICENSE) 与 [LICENSE_STATUS.md](docs/LICENSE_STATUS.md)。

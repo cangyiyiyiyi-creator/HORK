@@ -19,4 +19,4 @@ git push -u origin main
 
 建议仓库简介：`HOKR code and saved-result reproducibility materials for tropospheric NO2 reconstruction.`
 
-本目录尚未指定开源许可证。仓库可用性说明应写明源码与逐案例误差复算已提供，原始数据、模型权重及完整预测另行提供；不要把它描述为已验证的完整端到端重训包。
+根目录 `LICENSE` 指定了 MIT License，仅适用于仓库代码。仓库可用性说明应写明源码与逐案例误差复算已提供，原始数据、模型权重及完整预测另行提供；不要把它描述为已验证的完整端到端重训包。
