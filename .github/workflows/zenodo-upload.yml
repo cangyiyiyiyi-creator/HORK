@@ -4,7 +4,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: hokr-zenodo-upload-25742316
+  group: hokr-zenodo-parts-25742316
   cancel-in-progress: false
 jobs:
   upload:
