@@ -58,6 +58,7 @@
     "reproducibility/submission_20261229/ZENODO_CHUNKS.json": "3fb92054ff7fe9eb97a7fabab2f8aada431e57984ae0200ff5fb096f5d257a90",
     "requirements.txt": "fa2cf23f28a1a76c3e879d615331253184d763db1fb724fffe90988ea7781392",
     "scripts/check_models.py": "e1aff1421f38ea64bb46b263aafe3170d024769feb79614f453258011a9c340e",
+    "scripts/restore_zenodo_chunks.py": "03c34d8f3c351d13fa43dcf8c54901acbea1e1ce69df55054f38db18d848737e",
     "scripts/upload_zenodo_chunks.py": "b579d1bfcfe4858a9fa939a8ae14956f2aa831b5ae26dfaed41dea1476ee79fa",
     "scripts/upload_zenodo_from_github.py": "cc59caa582a7af0a5eac6132184ee994c7cf4c336a2d3e3f6a51296dac0c6d53",
     "scripts/verify_release.py": "6eb50dd13c2f1f37c87e3af53759dc7ae35ef54cc5b1c2da6e8f1b2b3b4a4239",
