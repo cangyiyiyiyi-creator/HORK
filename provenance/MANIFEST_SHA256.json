@@ -9,7 +9,7 @@
   "files": {
     ".gitattributes": "8cd9941f707ad43e9b7dfe3590de107017d610d3204eafcfeb43bde7f5a1674a",
     ".github/workflows/verify.yml": "ed0fb4b8d660c6edd4bf0733cfee1e0898e99104e22b73c16fe05eca4c178b2a",
-    ".github/workflows/zenodo-upload.yml": "01e2bccee24d7c0f0a13362b7165db0abc741bf93ac67a1fb65196094b8328a6",
+    ".github/workflows/zenodo-upload.yml": "b54febcd83bacfbbc915b3199ed32d54ef953ea410dd1692fede164041426cab",
     ".gitignore": "377ca41c814ff4fdbc359281a6dabfd022eb89c9b10c6edcde79e561221245b7",
     "LICENSE": "e9b5da1ff63ff58dae89e1b51890a0ae3e029a039575d41bde06f103c91ff19e",
     "README.md": "51dce92ab1d02ac7129a7d0875459b35ad2b46752cccbc887df8d8d63b7e4cdd",
@@ -56,7 +56,7 @@
     "reproducibility/submission_20261229/UPLOAD_RECEIPT_2026.json": "3b8da5ef19ae5d73fe1afd312a024d401f8534d2e37e17b4bbdeba22609b2564",
     "requirements.txt": "fa2cf23f28a1a76c3e879d615331253184d763db1fb724fffe90988ea7781392",
     "scripts/check_models.py": "e1aff1421f38ea64bb46b263aafe3170d024769feb79614f453258011a9c340e",
-    "scripts/upload_zenodo_from_github.py": "0310151cba41a2e1bdb45a1cfa97462fc6eae90ccd86527c25c27032cce24392",
+    "scripts/upload_zenodo_from_github.py": "6beecd3f198878226dcff5986fd88c237e3bfd0c3d346466a4f44202c91a46f3",
     "scripts/verify_release.py": "6eb50dd13c2f1f37c87e3af53759dc7ae35ef54cc5b1c2da6e8f1b2b3b4a4239",
     "scripts/verify_submission_assets.py": "2db6ec6bb6d0cd8ba5e49b6526397f793869a4d277df5d0aaac076829bb17709",
     "source/RESEARCH/_SHELVED_20261104/hokr_submission_rev1_e10_20261104/VALIDATION_2026_AUTHOR/grid_2026_author.py": "06a9a461c1e35b7808bbd93d85f0207a01b614f8df5c89b2237ba3c9b643465c",

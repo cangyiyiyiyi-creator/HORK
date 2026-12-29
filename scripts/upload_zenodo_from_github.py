@@ -23,6 +23,8 @@ HEADERS = {'Authorization': f'Bearer {TOKEN}', 'Accept': 'application/json',
 
 def request_json(url, *, authenticated=False, method='GET'):
     headers = HEADERS if authenticated else {'Accept': 'application/json', 'User-Agent': 'HOKR-submission-archive/1.0'}
+    if urllib.parse.urlsplit(url).hostname == 'api.github.com':
+        headers = dict(headers, Authorization='Bearer ' + os.environ['GITHUB_TOKEN'])
     for attempt in range(5):
         request = urllib.request.Request(url, headers=headers, method=method)
         try:
