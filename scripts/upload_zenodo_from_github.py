@@ -27,16 +27,7 @@ PROGRESS_LOCK = threading.Lock()
 def update_progress(name, state, **details):
     with PROGRESS_LOCK:
         PROGRESS[name] = dict(state=state, updated_at=time.time(), **details)
-        payload = json.dumps(PROGRESS).encode('utf-8')
-        request = urllib.request.Request(
-            'https://zenodo.org/api/files/9a13e57f-2716-430b-8120-ade304e17cc4/'
-            'ZENODO_TRANSFER_PROGRESS.json', data=payload, method='PUT',
-            headers=dict(HEADERS, **{'Content-Type': 'application/json'}))
-        try:
-            with urllib.request.urlopen(request, timeout=15) as response:
-                response.read()
-        except (urllib.error.URLError, TimeoutError):
-            print('Progress update will be retried on the next transfer check.', flush=True)
+        Path('TRANSFER_PROGRESS.json').write_text(json.dumps(PROGRESS, indent=2) + '\n')
 
 
 def upload_position(process, path):
@@ -112,12 +103,12 @@ def transfer(asset, bucket):
         url = bucket.rstrip('/') + '/' + urllib.parse.quote(name)
         config = f'header = "Authorization: Bearer {TOKEN}"\n'
         config += 'header = "User-Agent: HOKR-submission-archive/1.0"\n'
-        for attempt in range(3):
+        for attempt in range(5):
             print(f'Uploading {name}, attempt {attempt + 1}', flush=True)
             response_path = folder / 'response.json'
             process = subprocess.Popen([
                 'curl', '--config', '-', '--fail-with-body', '--silent', '--show-error',
-                '--connect-timeout', '30', '--speed-time', '120', '--speed-limit', '1024',
+                '--connect-timeout', '30', '--speed-time', '300', '--speed-limit', '1024',
                 '--max-time', '7200', '--header', 'Content-Type: application/octet-stream',
                 '--upload-file', str(path), '--output', str(response_path), url,
             ], text=True, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
@@ -158,6 +149,14 @@ def main():
     expected += ['SHA256SUMS',
                  'SHA256SUMS_2026', 'ASSETS_2026.csv', 'COVERAGE_2026.json',
                  'ARCHIVE_2026.json', 'ARCHIVE_AND_ACCESS_CN.md']
+    group = os.environ.get('ASSET_GROUP', '')
+    verify_only = os.environ.get('VERIFY_ONLY') == 'true'
+    if group == 'supplement':
+        expected = [expected[0]]
+    elif group == 'metadata':
+        expected = [name for name in expected if not name.endswith('.tar.zst') and '.part' not in name]
+    elif group:
+        expected = [f'HOKR_GMD_ARCHIVE_20261227.tar.zst.part{int(group):02d}']
     assets = {item['name']: item for item in release['assets']}
     if any(name not in assets for name in expected):
         raise RuntimeError('The release is missing an expected asset')
@@ -171,10 +170,19 @@ def main():
     if record['submitted']:
         raise RuntimeError('The Zenodo record is already published')
     receipts = []
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        futures = [pool.submit(transfer, assets[name], record['links']['bucket']) for name in expected]
-        for future in as_completed(futures):
-            receipts.append(future.result())
+    if verify_only:
+        remote = {item['filename']: item for item in request_json(API + '/files', authenticated=True)}
+        for name in expected:
+            if name not in remote or int(remote[name]['filesize']) != assets[name]['size']:
+                raise RuntimeError(f'Missing or wrong-sized Zenodo file {name}')
+            receipts.append(dict(name=name, bytes=assets[name]['size'],
+                                 sha256=assets[name]['digest'].removeprefix('sha256:'),
+                                 md5=remote[name]['checksum'].removeprefix('md5:')))
+    else:
+        with ThreadPoolExecutor(max_workers=1 if group else 3) as pool:
+            futures = [pool.submit(transfer, assets[name], record['links']['bucket']) for name in expected]
+            for future in as_completed(futures):
+                receipts.append(future.result())
     remote_files = {item['filename']: item for item in request_json(API + '/files', authenticated=True)}
     original_hash = hashlib.sha256()
     for receipt in sorted(receipts, key=lambda item: item['name']):
@@ -191,10 +199,10 @@ def main():
             raise RuntimeError(f'Zenodo download SHA-256 mismatch: {name}')
         receipt['zenodo_download_sha256_verified'] = True
     expected_original_hash = 'f91900c94f799b33c5c183fb192cce1805348d9bff9f35bc9bb693f137534259'
-    if original_hash.hexdigest() != expected_original_hash:
+    if not group and original_hash.hexdigest() != expected_original_hash:
         raise RuntimeError('The reconstructed Zenodo archive has a different SHA-256')
     receipt = {'deposition_id': DEPOSITION_ID, 'github_release': release['html_url'],
-               'original_archive_sha256': original_hash.hexdigest(),
+               'original_archive_sha256': original_hash.hexdigest() if not group else None,
                'assets': sorted(receipts, key=lambda item: item['name'])}
     Path('ZENODO_TRANSFER_RECEIPT.json').write_text(json.dumps(receipt, indent=2) + '\n')
     print(f'All {len(receipts)} release assets transferred and verified.', flush=True)
