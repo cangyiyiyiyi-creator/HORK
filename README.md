@@ -58,7 +58,7 @@ python -B scripts/check_models.py
 
 ## 完整训练与模型推理所需材料
 
-模型权重、2024–2025 输入缓存、预测和验证结果已发布到 [固定版本 GitHub Release](https://github.com/cangyiyiyiyi-creator/HORK/releases/tag/hokr-gmd-20261227)。2026H1 主比较的网格、历史输入、CAMS 日场和检查点另附 `HOKR_2026_H1_SUPPLEMENT_20261229.tar.zst`。访问条件、各年份覆盖范围及持久归档 DOI 的待补状态见 [归档与访问说明](docs/ARCHIVE_AND_ACCESS_CN.md)。
+模型权重、2024–2025 输入缓存、预测和验证结果已发布到 [固定版本 GitHub Release](https://github.com/cangyiyiyiyi-creator/HORK/releases/tag/hokr-gmd-20261227)。2026H1 主比较的网格、历史输入、CAMS 日场和检查点另附 `HOKR_2026_H1_SUPPLEMENT_20261229.tar.zst`。持久归档版本 DOI 为 [10.5281/zenodo.25742316](https://doi.org/10.5281/zenodo.25742316)，覆盖原 2024–2025 归档及 2026H1 主比较附件，云端下载副本已逐块核验 SHA-256。访问条件、恢复命令和各年份覆盖范围见 [归档与访问说明](docs/ARCHIVE_AND_ACCESS_CN.md)。
 
 本目录提供**源码与核心结果复算材料**。大型 NPZ/NPY 输入缓存、模型权重和 2024–2025 验证预测通过上述 Release 提供；源码目录内保留样本清单、路径、选中步数和 SHA256。原始遥感数据的获取及其余图表的资产需求见 [DATA_AND_ASSETS_CN.md](docs/DATA_AND_ASSETS_CN.md)。
 

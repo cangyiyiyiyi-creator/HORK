@@ -1,0 +1,24 @@
+{
+  "doi": "10.5281/zenodo.25742316",
+  "record_url": "https://zenodo.org/records/25742316",
+  "state": "published",
+  "creator": "代程宇",
+  "version": "hokr-gmd-20261227+2026H1-20261229",
+  "scientific_source_commit": "32071b430c56537f47491ad40ab8a6d01f3eac4b",
+  "additional_source_snapshot_commit": "e34582016eb84caf390d8581e130e49b89aac2b3",
+  "original_archive": {
+    "bytes": 24946481657,
+    "sha256": "f91900c94f799b33c5c183fb192cce1805348d9bff9f35bc9bb693f137534259"
+  },
+  "supplement_2026": {
+    "bytes": 446809174,
+    "sha256": "e432824610894d3615f05c1328237fc6f06f1bbb52ff84f5ded0f5b0e62c105a"
+  },
+  "verified_data_files": 81,
+  "verification_receipt_sha256": "680497f7c79ff009dd77bc5457129f82ecf1ba2dd226fd3066cde9080aca7799",
+  "verification_run_url": "https://github.com/cangyiyiyiyi-creator/HORK/actions/runs/52553887509",
+  "verified_at": "2026-12-29T18:05:16Z",
+  "code_license": "MIT",
+  "weights_and_caches": "Public download; separate reuse licences unspecified; existing rights and upstream terms retained",
+  "conditional_fusion_2026_assets_complete": false
+}

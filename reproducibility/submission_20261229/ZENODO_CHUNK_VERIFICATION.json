@@ -1,0 +1,655 @@
+{
+  "deposition_id": 25742316,
+  "original_archive_sha256": "f91900c94f799b33c5c183fb192cce1805348d9bff9f35bc9bb693f137534259",
+  "chunks": [
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part01.chunk01",
+      "offset": 0,
+      "bytes": 332049067,
+      "sha256": "3928a735e1d790878a473c13322c8b9467654659ff1f4a5a94fd9be47ff51984",
+      "md5": "b2910cd17601dc89e2028135de2e3f11",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part01.chunk02",
+      "offset": 332049067,
+      "bytes": 332049067,
+      "sha256": "39a6b443b8b72f1c6c4c0f796c093c9168d5a96fce3a5b2dc70afb74d67b1a5d",
+      "md5": "c14e4aba9f94f2a9b4d3adb887451d88",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part01.chunk03",
+      "offset": 664098134,
+      "bytes": 332049067,
+      "sha256": "44c77f0aa519f34b850da33e66c28d0dcd0a92fd40f583b4ce1dd843fc6cf376",
+      "md5": "64e7d7b23f0ec813101ae26572d210d6",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part01.chunk04",
+      "offset": 996147201,
+      "bytes": 332049067,
+      "sha256": "adca181f51ff6ff2efb66843f4fca17a2918ed69297ef134c757f78d07d1ec3a",
+      "md5": "7aea1b7131e7ea5c44d2e3590532d2a2",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part01.chunk05",
+      "offset": 1328196268,
+      "bytes": 332049067,
+      "sha256": "e49ad7eaf77799408338b8824085961a6533ddaf99b5c95f00d2930e96bfa5ee",
+      "md5": "0ca6885dd5bac3ca79dbddca3e82935b",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part01.chunk06",
+      "offset": 1660245335,
+      "bytes": 332049065,
+      "sha256": "a49d5862083500ab2c5b33be0cc679b7f2e4e0127f5f70e9a964152120037565",
+      "md5": "831a55b61e2b2bf661ef71075ecc9643",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part02.chunk01",
+      "offset": 0,
+      "bytes": 332049067,
+      "sha256": "87c73a2881a7cac58c07eab4480d10676ef310e2f2e66c89335e25eeffd95b21",
+      "md5": "73582f5c52b36b97d0eabbd88ba0eb70",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part02.chunk02",
+      "offset": 332049067,
+      "bytes": 332049067,
+      "sha256": "9e27da354dd9b22ae5ec78b3d73349beb09a0734db49bc380c8472b92c62788a",
+      "md5": "80d20aa9eac2a39cc46cacea837a1667",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part02.chunk03",
+      "offset": 664098134,
+      "bytes": 332049067,
+      "sha256": "f424c948fa94f925e32ac27c028040ee4eecd94ce319c284f2c90267d4af4268",
+      "md5": "c71db0db65a892523655394ddfbdc467",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part02.chunk04",
+      "offset": 996147201,
+      "bytes": 332049067,
+      "sha256": "0fdb447971e3556bb704f10481604ccd4c563157a04ace7a8e559ab1cb26df17",
+      "md5": "f0d75a267b1b33c9d1d25e46f44987e3",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part02.chunk05",
+      "offset": 1328196268,
+      "bytes": 332049067,
+      "sha256": "bad8f9760e57513400c450c69a9868811217d2280945308a500157750ac3fe34",
+      "md5": "5606503c5ebc7958dd6c6912e978f811",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part02.chunk06",
+      "offset": 1660245335,
+      "bytes": 332049065,
+      "sha256": "f75b1e1de8b2b453aaba5dda9f1f73a276ab1c2b018b8c1d64048ceea1792e9b",
+      "md5": "c8c7394778777d32c8bd2f7f914d947e",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part03.chunk01",
+      "offset": 0,
+      "bytes": 332049067,
+      "sha256": "e1901c3dbf5862485a1e0249a1a8c855f736980c4d0bc61f3645f54f1e9cbfbf",
+      "md5": "b457a3af74203f8a9732bb288ef8bf31",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part03.chunk02",
+      "offset": 332049067,
+      "bytes": 332049067,
+      "sha256": "2a56a0b1152103157c49e998a8ce2b230c877d0546218847108da1b4e9d3fee6",
+      "md5": "0f0c48930b5af5541eca822bb6e03240",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part03.chunk03",
+      "offset": 664098134,
+      "bytes": 332049067,
+      "sha256": "fdc277218b9c1ad48bf22d6191778f924461f5646ef3fa94a466c74883d5019d",
+      "md5": "a408dccf2b881e49be5de6880a144df2",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part03.chunk04",
+      "offset": 996147201,
+      "bytes": 332049067,
+      "sha256": "7c59903582ef3934d45d055f1e8fe95f9e64cbdd19a3ba6321aa7af5c365097d",
+      "md5": "bc9f76220dbe27cfef74cf1674bfa04d",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part03.chunk05",
+      "offset": 1328196268,
+      "bytes": 332049067,
+      "sha256": "68559109e7d2587cdcdf52c00928e9e9549c23148c13c96143e54febbbd72507",
+      "md5": "334dc7b9078cef2e5ee313f8f528f8f2",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part03.chunk06",
+      "offset": 1660245335,
+      "bytes": 332049065,
+      "sha256": "424671f7e7f0944525a4674c093acd4f4d97a0f18db8a5faa88bd9818015c014",
+      "md5": "a1a49db549506f93c28c5f055d2b50fa",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part04",
+      "offset": 0,
+      "bytes": 1992294400,
+      "sha256": "999b2a9e618d2922bb790b35cfd68b3d6dbf5f837d2be2e6dd8fc0b9cb573b62",
+      "md5": "aa5f21ddddaf4198ab7dc7eff7c06e60",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part05.chunk01",
+      "offset": 0,
+      "bytes": 332049067,
+      "sha256": "80427649f22673a9156c42c1879798c80b7bd54833dd0b3f1adcf171c9da5f92",
+      "md5": "653f3e8da98e570bd2e586a017c4b6df",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part05.chunk02",
+      "offset": 332049067,
+      "bytes": 332049067,
+      "sha256": "ae757569cffc6c0629af5130cdc4074f393487b8c817e21cf188c82bf8616c92",
+      "md5": "d866164bf26a69de39ddca0d6ba9e662",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part05.chunk03",
+      "offset": 664098134,
+      "bytes": 332049067,
+      "sha256": "2fa0ac264a748798f3ce1d785027701ece585587a7fedc1f1805a29fc28fd841",
+      "md5": "4c6acb092986cce40e57f7c6dcffcd6d",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part05.chunk04a",
+      "offset": 996147201,
+      "bytes": 166024534,
+      "sha256": "8fdf8a876901d5529f133d5c076be08a6f1c337c4dcfd0b79665b037137e396b",
+      "md5": "1fa10c7c7ed889d1f0f0996f888f0a19",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part05.chunk04b",
+      "offset": 1162171735,
+      "bytes": 166024533,
+      "sha256": "e28423e0391a4a8c1a81235665e2ac5ac400f5fe3819299fd81e3d03bc51c91a",
+      "md5": "8a5c22f2b8da005326113f604e08a7d4",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part05.chunk05",
+      "offset": 1328196268,
+      "bytes": 332049067,
+      "sha256": "4107745120aa72e61c8477979a3b854d67131506f1584111ce3f9289ad880d0e",
+      "md5": "4f30740585959e2ba12725b47f40519a",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part05.chunk06a",
+      "offset": 1660245335,
+      "bytes": 166024533,
+      "sha256": "86e575d77526f8648c2e74f2ccab68b4eeea6415ccb3a2da6fd877359d629d2f",
+      "md5": "580835aee2f93897bdad56d71591d534",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part05.chunk06b",
+      "offset": 1826269868,
+      "bytes": 166024532,
+      "sha256": "2c42553c25cf4183dd7301ba5838d4daf3fe5129e342ac58ea6b2e938f61454d",
+      "md5": "acd1cbe20372c32c9033b9a229da90ce",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part06",
+      "offset": 0,
+      "bytes": 1992294400,
+      "sha256": "024cff42ba2e892bf8453f1effce38521128d1f28deb805bd8564a18368cc3b7",
+      "md5": "af597a9cbfc7a9ab65b59a4b6d591d64",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part07.chunk01",
+      "offset": 0,
+      "bytes": 332049067,
+      "sha256": "e71c1d0e2885b701ab56bcdd8aa70df61bf76722760099a03d994d49905261be",
+      "md5": "77678d0e60c7ef96bc940440ed3becc7",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part07.chunk02",
+      "offset": 332049067,
+      "bytes": 332049067,
+      "sha256": "c410171acffd2154cd84f6b34030ae72bec8da8421f3d8edee5a8012b1c90fb1",
+      "md5": "ad5aa099d02df786415c9b3b29bb3a25",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part07.chunk03",
+      "offset": 664098134,
+      "bytes": 332049067,
+      "sha256": "1dc71aa8ff88d7c1b13028fae2fc90c71c902139b9a2d0ef903f83e08c6da68b",
+      "md5": "496d7d374eb9a1e27951263cb7b3b06b",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part07.chunk04",
+      "offset": 996147201,
+      "bytes": 332049067,
+      "sha256": "4c942e4bbd52074eeecb560e7f3c6b8e636f7ba06876620ee89c4e3b24a1797f",
+      "md5": "d94e717d59a7b934d77299635d09e314",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part07.chunk05",
+      "offset": 1328196268,
+      "bytes": 332049067,
+      "sha256": "bbfe76f28eb6511560c142824edc6f97ceeedf1db8204034874c0d5f9ea15914",
+      "md5": "7bf1310c9c03c7ba0a92065c61000cf3",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part07.chunk06",
+      "offset": 1660245335,
+      "bytes": 332049065,
+      "sha256": "9f84cb96941a22e86a43b45b859e11d546f2edb987ecfa13122b4efe5e95e48f",
+      "md5": "50c4f61753ccea6b56a37a286a0301b0",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part08.chunk01",
+      "offset": 0,
+      "bytes": 332049067,
+      "sha256": "59580dacb642d4825c9c7ab6aa0a586de5868681327134b4f61c94819c9f17d3",
+      "md5": "99234c14bd8ef57847b3c52b1ec8b396",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part08.chunk02",
+      "offset": 332049067,
+      "bytes": 332049067,
+      "sha256": "8d3c24d873c3aec418acfa51188600d69212ae4e1769fe15fe4ca288d1563883",
+      "md5": "ea702d31a3ccea0c8676359120a49bff",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part08.chunk03",
+      "offset": 664098134,
+      "bytes": 332049067,
+      "sha256": "5fbafbb3873815c74c4b97574e6df03c3b3798ec9f6c8bdaaf3fc4d09be1ddf2",
+      "md5": "5b4eacb8976c786b3b11a15fd346932e",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part08.chunk04",
+      "offset": 996147201,
+      "bytes": 332049067,
+      "sha256": "6f850cfd31ebd28bd4b9bb6d52454e4b61495ff9974e5714cdfad0a3d6be4c5d",
+      "md5": "80e27a9221902b3a8fadb41f270e561b",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part08.chunk05",
+      "offset": 1328196268,
+      "bytes": 332049067,
+      "sha256": "8e3a0326518dc7bc9620fa5ffbd8afe1557c8f0f5e10fa788fbda059ce167354",
+      "md5": "4f77186541f8bf43037be12af9c0c4f8",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part08.chunk06",
+      "offset": 1660245335,
+      "bytes": 332049065,
+      "sha256": "b94e61be8bfd608b21e4070fc99c4ff901aad92c49449e6a98d858cb14d82531",
+      "md5": "619242a00766a57b6b25c901d4a8bd6c",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part09.chunk01",
+      "offset": 0,
+      "bytes": 332049067,
+      "sha256": "a96b1f7c0339615356b1356ebf5eb286bc87f929bd52739221afdb835c561adb",
+      "md5": "ca6e146b9c30f380a9dac728531e72b3",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part09.chunk02",
+      "offset": 332049067,
+      "bytes": 332049067,
+      "sha256": "d1c831071e6375cf19ce9bcbd1bc29e7f9ca687e4cfb53391f2cfcd007b0dfe3",
+      "md5": "45b8e3c4c0d19170100c45aa969c5d7f",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part09.chunk03",
+      "offset": 664098134,
+      "bytes": 332049067,
+      "sha256": "13c09423ebb08254a322661d1874b51e4b7fd0cf21aea48e43d80fd0a0b66aec",
+      "md5": "9ff660256511c96dac17ba03077757a8",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part09.chunk04",
+      "offset": 996147201,
+      "bytes": 332049067,
+      "sha256": "75b55f8b1e1163b78c567af99d3f03761281b3e55981b0a4af3abafca09b8176",
+      "md5": "8e71883a3e0eef086a2e59a57982946f",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part09.chunk05",
+      "offset": 1328196268,
+      "bytes": 332049067,
+      "sha256": "3888435bb78ed01f99298bcc3b0775524cd1b07e48df115783dcfac295f3d7b0",
+      "md5": "6bd080b624cbefdc042a846935b3bcb9",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part09.chunk06",
+      "offset": 1660245335,
+      "bytes": 332049065,
+      "sha256": "a030fb5673fdf166e1370fcc0180ff63513cf98941406bd746a643b752bb83d9",
+      "md5": "5cbd9c9617d8dfaa8edda6000b8ad52f",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part10.chunk01",
+      "offset": 0,
+      "bytes": 332049067,
+      "sha256": "f37e18496679e1d7fe42e9e467215ce18e00af3cf87f0385cb224da0bb30ee65",
+      "md5": "4cc358ba7a6bf913336431f872b5abc7",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part10.chunk02",
+      "offset": 332049067,
+      "bytes": 332049067,
+      "sha256": "a35c762e98ed211dabafd8bcf8dcf0f3d6a25a23d07753f93aa924b3ddef6927",
+      "md5": "d88726aa710b65eeaf2d81cf610b4f1d",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part10.chunk03",
+      "offset": 664098134,
+      "bytes": 332049067,
+      "sha256": "31dfb9f65147c424504777a7c0ede420154ff8371ac2379c182c23db72eca687",
+      "md5": "779ef9a3c2862d1e67d47afeb1572266",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part10.chunk04",
+      "offset": 996147201,
+      "bytes": 332049067,
+      "sha256": "3079f8b6b7d398dbd4b613353552882000b2d61a5a6414c52612e738bfb1f24a",
+      "md5": "9d091becdbcb685ac1ff1f893810cef9",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part10.chunk05a",
+      "offset": 1328196268,
+      "bytes": 166024534,
+      "sha256": "08c79eabddc32ca17a17cab4887c78b457bb2ea4dfd245a54c6c2825082df4e7",
+      "md5": "5ffe10b1eb405d8f22a3c2b0b930effe",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part10.chunk05b",
+      "offset": 1494220802,
+      "bytes": 166024533,
+      "sha256": "f90ff467e261d21b655c0664060cf55984350bab3079711378821b8fa4fe6ef5",
+      "md5": "f377753e6f5bf846a2a01b0698e7b460",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part10.chunk06a",
+      "offset": 1660245335,
+      "bytes": 166024533,
+      "sha256": "0e809920085aa40c154d7d53b53f3d2bf3ee8ef0072cd864cdf72e08da7b11f1",
+      "md5": "0a8b83795920ea82950d84ed7e5cf62d",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part10.chunk06b",
+      "offset": 1826269868,
+      "bytes": 166024532,
+      "sha256": "daf0e483df4af816c1b0fdc9d325bef3666a2d38c44848f1b135ec27b96fd4bc",
+      "md5": "80d089eb2cf290e6ad016d96a196dce1",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part11.chunk01a",
+      "offset": 0,
+      "bytes": 166024534,
+      "sha256": "9619e18665331e634b1f6b30c700fd18bb37fb0053220dd0b287bb59f6c520a4",
+      "md5": "cfb7003f64c73b0c6c36a01e0c374afd",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part11.chunk01b",
+      "offset": 166024534,
+      "bytes": 166024533,
+      "sha256": "e641d2a866039e35b4ba798ab923049d0b8cff768979fe99b41ecf8fc9ff1b45",
+      "md5": "17fe79fa2f2d701350f3eae7b035b6fe",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part11.chunk02a",
+      "offset": 332049067,
+      "bytes": 166024534,
+      "sha256": "83d74da3e91319fec2443586d205a7224dd13a87d663b752193c8a0c1ba24c53",
+      "md5": "63205f77ce3f26c17d421505ba5b4719",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part11.chunk02b",
+      "offset": 498073601,
+      "bytes": 166024533,
+      "sha256": "eeda2b898013926d835d6baca78365579e800a21d8e4bb350e5ad43249126054",
+      "md5": "b458b120a8da50755d2e458115dee44d",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part11.chunk03a",
+      "offset": 664098134,
+      "bytes": 166024534,
+      "sha256": "bb23aa0a9139d9c4c72638d2aecd446a73d315aff49f7e0f489d76d3bf79f4d2",
+      "md5": "3d0dcf666f7c3968e6272618a5c74edd",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part11.chunk03b",
+      "offset": 830122668,
+      "bytes": 166024533,
+      "sha256": "86a9729fafba095563b0e477f03d56d7dde4562fc94d08669d9f3de5e1957f13",
+      "md5": "44521ae1d747b2e08dc721173280e08e",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part11.chunk04",
+      "offset": 996147201,
+      "bytes": 332049067,
+      "sha256": "8e40d34e42a02a69f17fc754a1be6eed8e267f983a7fd6653112c446370d053c",
+      "md5": "0260908da3b9d15fd2e2c88201f7211e",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part11.chunk05a",
+      "offset": 1328196268,
+      "bytes": 166024534,
+      "sha256": "a673d95ee9daf6d9aaf4682f91f0caca97a5bca937c0e192b239615dcf898992",
+      "md5": "ae5fc08aab98ed3caf6ed063215182ae",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part11.chunk05b",
+      "offset": 1494220802,
+      "bytes": 166024533,
+      "sha256": "39b002f19fec48dd5696b8117553dd8bf5b109dd45f9592e4cc393aaca0d5006",
+      "md5": "75e6c7407656bbc4b96ea76d750c6c9d",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part11.chunk06",
+      "offset": 1660245335,
+      "bytes": 332049065,
+      "sha256": "46472ffc1c6286564c101949dfb88741e9c2b9b14d67772b2ba145f8b395238e",
+      "md5": "fdae3d8c0c602b5f0da8855f43df1e65",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part12.chunk01a",
+      "offset": 0,
+      "bytes": 166024534,
+      "sha256": "7dc360414437df2660c85fc0ae8a0edfcdbd3bbd3a7a712113ad10cf3a418a70",
+      "md5": "cc8885c6abbd51c771589ea7bab6095f",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part12.chunk01b",
+      "offset": 166024534,
+      "bytes": 166024533,
+      "sha256": "f615ab02da21740b3564d5e9c3d7ede5fe664f56f19d39718463178ff9503f44",
+      "md5": "9cf75e47333921c9f4281bbd77134603",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part12.chunk02",
+      "offset": 332049067,
+      "bytes": 332049067,
+      "sha256": "86262b77b986694e0568bfb8bb630d92101a0b337becf6b480e3b9367a44cdc2",
+      "md5": "c271c12b7ceed357a0eca3171939dd3a",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part12.chunk03a",
+      "offset": 664098134,
+      "bytes": 166024534,
+      "sha256": "49d33b803fdceaf1e2dd71ba7994e5f7da755a611cf3c193975a8fe85ce91b6b",
+      "md5": "5ad93ab0b9bc0968f24ac63c6a2e3c5f",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part12.chunk03b",
+      "offset": 830122668,
+      "bytes": 166024533,
+      "sha256": "0e47e526cc6d6764b2cee6e0290960ead9972a618f3c70815b0e49017b031894",
+      "md5": "96b9628dee91104590797e1c5e4decc1",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part12.chunk04a",
+      "offset": 996147201,
+      "bytes": 166024534,
+      "sha256": "d308a4daf90f5bd24650f8c68eb948b96132448e2a4a9c21f712928ead89b068",
+      "md5": "54eaca16a12fbeb814e12f06b4c56661",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part12.chunk04b",
+      "offset": 1162171735,
+      "bytes": 166024533,
+      "sha256": "259600263188888f6b0d9460d17ba127c91628eb4e5d9c6c91358eeb702713bd",
+      "md5": "50b60dd1d5d725be04e69a58b2b4c1eb",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part12.chunk05a",
+      "offset": 1328196268,
+      "bytes": 166024534,
+      "sha256": "8df48c36c3fd00d7a86d0a906d4f4e0d2e69fe8a7091c99319e30b359365e965",
+      "md5": "0eccd51ab32ed5bc0894b95f2905cfac",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part12.chunk05b",
+      "offset": 1494220802,
+      "bytes": 166024533,
+      "sha256": "b0a8e05a119812da7482e452258ebd462c533a549cc4f9316a519429c464e6ac",
+      "md5": "fc9ad94d1d9297b7979afe8b44a73271",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part12.chunk06a",
+      "offset": 1660245335,
+      "bytes": 166024533,
+      "sha256": "752ff3ebbbee8a01544b7bf049b28d1a0f067ff585c2d463162cb429d65e2620",
+      "md5": "35dcdf7e39aa390a0aaf069b89cdeac2",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part12.chunk06b",
+      "offset": 1826269868,
+      "bytes": 166024532,
+      "sha256": "880b1c1372d1f610f39814477f10e15e072b89cf88a0140cd8ce8156abe6df56",
+      "md5": "99377a8379543a684ef33c9cac546550",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part13.chunk01",
+      "offset": 0,
+      "bytes": 259737215,
+      "sha256": "a0c29712ea49ecf43744a44063433e29e1f341449daa43b8a460e5403a09dadd",
+      "md5": "c5612e6f96a5c1eb655edb0919e21db6",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part13.chunk02",
+      "offset": 259737215,
+      "bytes": 259737215,
+      "sha256": "9e404668e0c179fef73be9d751e7301de26df0ffc5231f6796807967034645d0",
+      "md5": "dc0020df7db9f3afbf23bd62ed144699",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part13.chunk03",
+      "offset": 519474430,
+      "bytes": 259737215,
+      "sha256": "6c2954f0d801d6825d790915625358f16160e2269bd262858d5de0edbcbe9216",
+      "md5": "c61b8a8545c073262c9d42516e6d7fec",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_GMD_ARCHIVE_20261227.tar.zst.part13.chunk04",
+      "offset": 779211645,
+      "bytes": 259737212,
+      "sha256": "608ad5ffc05340c4284cb3d2e09900800609ba0790496a11b918fcc4bc698e0a",
+      "md5": "773a05b53e5125754102a623439af443",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_2026_H1_SUPPLEMENT_20261229.tar.zst.chunk01",
+      "offset": 0,
+      "bytes": 223404587,
+      "sha256": "21c7e07904fd8e1840f47b11699411476038699d60395a3519dba1fa4b2fc773",
+      "md5": "35b273b0c093601f7ce9f91f3e5a76b0",
+      "zenodo_download_sha256_verified": true
+    },
+    {
+      "name": "HOKR_2026_H1_SUPPLEMENT_20261229.tar.zst.chunk02",
+      "offset": 223404587,
+      "bytes": 223404587,
+      "sha256": "59fa7773abf3e5984dbc6f0eb1f5e80d6680f3023102c2236e9aa8ea6ea5932b",
+      "md5": "a9e39f2db9c3a8327a22e168808defa6",
+      "zenodo_download_sha256_verified": true
+    }
+  ],
+  "all_zenodo_download_sha256_verified": true
+}
