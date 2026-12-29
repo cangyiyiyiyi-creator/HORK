@@ -1,0 +1,25 @@
+name: Transfer frozen HOKR release to Zenodo
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hokr-zenodo-upload-25742316
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload and verify the frozen release files
+        env:
+          ZENODO_ACCESS_TOKEN: ${{ secrets.HOKR_ZENODO_UPLOAD_TOKEN }}
+        run: python3 -u scripts/upload_zenodo_from_github.py
+      - name: Preserve transfer receipt
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zenodo-transfer-receipt-25742316
+          path: ZENODO_TRANSFER_RECEIPT.json
+          retention-days: 14
