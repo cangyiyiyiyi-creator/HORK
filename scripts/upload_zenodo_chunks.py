@@ -20,7 +20,7 @@ def run_curl(url, output, *, upload=None):
     config = f'header = "Authorization: Bearer {TOKEN}"\n'
     arguments = ['curl', '--config', '-', '--fail-with-body', '--silent', '--show-error',
                  '--connect-timeout', '30', '--speed-time', '300', '--speed-limit', '1024',
-                 '--max-time', '1200', '--output', str(output), '--write-out', '%{http_code}']
+                 '--max-time', '3600', '--output', str(output), '--write-out', '%{http_code}']
     if upload:
         arguments += ['--upload-file', str(upload), '--header', 'Content-Type: application/octet-stream']
     result = subprocess.run(arguments + [url], input=config, text=True,
