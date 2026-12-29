@@ -1,0 +1,59 @@
+name: Complete pending HOKR Zenodo chunks
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hokr-zenodo-pending-chunks-25742316
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04-arm
+    outputs:
+      matrix: ${{ steps.prepare.outputs.matrix }}
+      missing_count: ${{ steps.prepare.outputs.missing_count }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: prepare
+        name: Identify missing chunks and verify existing server checksums
+        env:
+          ZENODO_ACCESS_TOKEN: ${{ secrets.HOKR_ZENODO_UPLOAD_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          PREPARE_MATRIX: 'true'
+        run: python3 -u scripts/upload_zenodo_chunks.py
+  upload:
+    needs: prepare
+    if: needs.prepare.outputs.missing_count != '0'
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Transfer one missing chunk
+        env:
+          ZENODO_ACCESS_TOKEN: ${{ secrets.HOKR_ZENODO_UPLOAD_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          ASSET_GROUP: ${{ matrix.group }}
+          CHUNK_NAME: ${{ matrix.name }}
+        run: python3 -u scripts/upload_zenodo_chunks.py
+  verify:
+    needs: [prepare, upload]
+    if: ${{ always() && needs.prepare.result == 'success' && (needs.upload.result == 'success' || needs.upload.result == 'skipped') }}
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify every Zenodo chunk and the complete archive SHA-256
+        env:
+          ZENODO_ACCESS_TOKEN: ${{ secrets.HOKR_ZENODO_UPLOAD_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          VERIFY_ONLY: 'true'
+        run: python3 -u scripts/upload_zenodo_chunks.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zenodo-chunk-verification-25742316
+          path: ZENODO_CHUNK_VERIFICATION.json
+          retention-days: 14

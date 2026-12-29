@@ -19,7 +19,7 @@ def run_curl(url, output, *, upload=None):
     config = f'header = "Authorization: Bearer {TOKEN}"\n'
     arguments = ['curl', '--config', '-', '--fail-with-body', '--silent', '--show-error',
                  '--connect-timeout', '30', '--speed-time', '300', '--speed-limit', '1024',
-                 '--max-time', '2400', '--output', str(output)]
+                 '--max-time', '1200', '--output', str(output)]
     if upload:
         arguments += ['--upload-file', str(upload), '--header', 'Content-Type: application/octet-stream']
     return subprocess.run(arguments + [url], input=config, text=True,
@@ -45,6 +45,7 @@ def upload_group(group):
     assert not record['submitted']
     bucket = record['links']['bucket']
     receipt = []
+    selected_chunk = os.environ.get('CHUNK_NAME')
     with tempfile.TemporaryDirectory(prefix='hokr-chunks-') as temporary:
         folder = Path(temporary)
         original = folder / specification['name']
@@ -58,6 +59,8 @@ def upload_group(group):
         assert original.stat().st_size == specification['bytes'] and digest.hexdigest() == specification['sha256']
         with original.open('rb') as stream:
             for chunk in specification['chunks']:
+                if selected_chunk and chunk['name'] != selected_chunk:
+                    continue
                 previous = remote_files().get(chunk['name'])
                 if previous:
                     verify_remote(previous, chunk)
@@ -123,7 +126,20 @@ def verify_all():
 
 
 if __name__ == '__main__':
-    if os.environ.get('VERIFY_ONLY') == 'true':
+    if os.environ.get('PREPARE_MATRIX') == 'true':
+        present = remote_files()
+        missing = []
+        for specification in MANIFEST['files']:
+            for chunk in specification['chunks']:
+                if chunk['name'] in present:
+                    verify_remote(present[chunk['name']], chunk)
+                else:
+                    missing.append({'group':specification['group'], 'name':chunk['name']})
+        with Path(os.environ['GITHUB_OUTPUT']).open('a') as output:
+            output.write('matrix=' + json.dumps({'include':missing}) + '\n')
+            output.write('missing_count=' + str(len(missing)) + '\n')
+        print(f'{len(missing)} missing chunks will be transferred.', flush=True)
+    elif os.environ.get('VERIFY_ONLY') == 'true':
         verify_all()
     else:
         upload_group(os.environ['ASSET_GROUP'])
