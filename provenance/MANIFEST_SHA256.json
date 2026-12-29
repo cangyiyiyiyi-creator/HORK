@@ -56,7 +56,7 @@
     "reproducibility/submission_20261229/UPLOAD_RECEIPT_2026.json": "3b8da5ef19ae5d73fe1afd312a024d401f8534d2e37e17b4bbdeba22609b2564",
     "requirements.txt": "fa2cf23f28a1a76c3e879d615331253184d763db1fb724fffe90988ea7781392",
     "scripts/check_models.py": "e1aff1421f38ea64bb46b263aafe3170d024769feb79614f453258011a9c340e",
-    "scripts/upload_zenodo_from_github.py": "6beecd3f198878226dcff5986fd88c237e3bfd0c3d346466a4f44202c91a46f3",
+    "scripts/upload_zenodo_from_github.py": "e03db2b2b8e8dd01613f8dd9d864bbf633745e81ec6125395149557f1fbaa135",
     "scripts/verify_release.py": "6eb50dd13c2f1f37c87e3af53759dc7ae35ef54cc5b1c2da6e8f1b2b3b4a4239",
     "scripts/verify_submission_assets.py": "2db6ec6bb6d0cd8ba5e49b6526397f793869a4d277df5d0aaac076829bb17709",
     "source/RESEARCH/_SHELVED_20261104/hokr_submission_rev1_e10_20261104/VALIDATION_2026_AUTHOR/grid_2026_author.py": "06a9a461c1e35b7808bbd93d85f0207a01b614f8df5c89b2237ba3c9b643465c",

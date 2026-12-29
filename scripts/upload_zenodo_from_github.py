@@ -6,6 +6,7 @@ import os
 from pathlib import Path
 import subprocess
 import tempfile
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -19,6 +20,36 @@ API = f'https://zenodo.org/api/deposit/depositions/{DEPOSITION_ID}'
 TOKEN = os.environ['ZENODO_ACCESS_TOKEN']
 HEADERS = {'Authorization': f'Bearer {TOKEN}', 'Accept': 'application/json',
            'User-Agent': 'HOKR-submission-archive/1.0'}
+PROGRESS = {}
+PROGRESS_LOCK = threading.Lock()
+
+
+def update_progress(name, state, **details):
+    with PROGRESS_LOCK:
+        PROGRESS[name] = dict(state=state, updated_at=time.time(), **details)
+        payload = json.dumps(PROGRESS).encode('utf-8')
+        request = urllib.request.Request(
+            'https://zenodo.org/api/files/9a13e57f-2716-430b-8120-ade304e17cc4/'
+            'ZENODO_TRANSFER_PROGRESS.json', data=payload, method='PUT',
+            headers=dict(HEADERS, **{'Content-Type': 'application/json'}))
+        try:
+            with urllib.request.urlopen(request, timeout=15) as response:
+                response.read()
+        except (urllib.error.URLError, TimeoutError):
+            print('Progress update will be retried on the next transfer check.', flush=True)
+
+
+def upload_position(process, path):
+    descriptors = Path('/proc') / str(process.pid) / 'fd'
+    for descriptor in descriptors.glob('*'):
+        try:
+            if descriptor.resolve() == path:
+                info = descriptor.parent.parent / 'fdinfo' / descriptor.name
+                return int(next(line.split()[1] for line in info.read_text().splitlines()
+                                if line.startswith('pos:')))
+        except (FileNotFoundError, ProcessLookupError, StopIteration):
+            continue
+    return 0
 
 
 def request_json(url, *, authenticated=False, method='GET'):
@@ -60,6 +91,7 @@ def transfer(asset, bucket):
         md5 = hashlib.md5()
         sha256 = hashlib.sha256()
         print(f'Downloading {name} ({asset["size"]:,} bytes)', flush=True)
+        update_progress(name, 'downloading', total_bytes=asset['size'])
         with urllib.request.urlopen(asset['browser_download_url'], timeout=120) as response:
             with path.open('wb') as output:
                 for block in iter(lambda: response.read(8 * 1024 * 1024), b''):
@@ -83,14 +115,26 @@ def transfer(asset, bucket):
         for attempt in range(3):
             print(f'Uploading {name}, attempt {attempt + 1}', flush=True)
             response_path = folder / 'response.json'
-            result = subprocess.run([
+            process = subprocess.Popen([
                 'curl', '--config', '-', '--fail-with-body', '--silent', '--show-error',
                 '--connect-timeout', '30', '--speed-time', '120', '--speed-limit', '1024',
                 '--max-time', '7200', '--header', 'Content-Type: application/octet-stream',
                 '--upload-file', str(path), '--output', str(response_path), url,
-            ], input=config, text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-            if result.returncode == 0:
+            ], text=True, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+            process.stdin.write(config)
+            process.stdin.close()
+            process.stdin = None
+            while process.poll() is None:
+                try:
+                    process.communicate(timeout=30)
+                except subprocess.TimeoutExpired:
+                    position = upload_position(process, path)
+                    print(f'Transfer progress {name}: {position:,}/{asset["size"]:,} bytes read', flush=True)
+                    update_progress(name, 'uploading', total_bytes=asset['size'],
+                                    bytes_read=position, attempt=attempt + 1)
+            if process.returncode == 0:
                 check_remote(json.loads(response_path.read_text()), asset, local_md5)
+                update_progress(name, 'uploaded_md5_verified', total_bytes=asset['size'])
                 print(f'Verified Zenodo size and MD5: {name}', flush=True)
                 return dict(name=name, bytes=asset['size'], sha256=expected_sha256,
                             md5=local_md5, zenodo_md5_verified=True)
@@ -100,7 +144,7 @@ def transfer(asset, bucket):
                 check_remote(previous, asset, local_md5)
                 return dict(name=name, bytes=asset['size'], sha256=expected_sha256,
                             md5=local_md5, zenodo_md5_verified=True)
-            print(f'Retrying {name} after curl exit {result.returncode}', flush=True)
+            print(f'Retrying {name} after curl exit {process.returncode}', flush=True)
             time.sleep(10 * (attempt + 1))
         raise RuntimeError(f'Upload failed for {name}')
 
@@ -109,8 +153,9 @@ def main():
     release = request_json(f'https://api.github.com/repos/{REPOSITORY}/releases/tags/{TAG}')
     if release['draft'] or release['target_commitish'] != SOURCE_COMMIT:
         raise RuntimeError('Unexpected GitHub release version')
-    expected = [f'HOKR_GMD_ARCHIVE_20261227.tar.zst.part{number:02d}' for number in range(1, 14)]
-    expected += ['SHA256SUMS', 'HOKR_2026_H1_SUPPLEMENT_20261229.tar.zst',
+    expected = ['HOKR_2026_H1_SUPPLEMENT_20261229.tar.zst']
+    expected += [f'HOKR_GMD_ARCHIVE_20261227.tar.zst.part{number:02d}' for number in range(1, 14)]
+    expected += ['SHA256SUMS',
                  'SHA256SUMS_2026', 'ASSETS_2026.csv', 'COVERAGE_2026.json',
                  'ARCHIVE_2026.json', 'ARCHIVE_AND_ACCESS_CN.md']
     assets = {item['name']: item for item in release['assets']}
