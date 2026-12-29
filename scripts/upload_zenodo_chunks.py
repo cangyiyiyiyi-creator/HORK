@@ -1,5 +1,6 @@
 """Transfer small, independently verifiable chunks to the fixed Zenodo draft."""
 import hashlib
+from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 from pathlib import Path
@@ -96,18 +97,26 @@ def verify_all():
     receipts = []
     archive_digest = hashlib.sha256()
     with tempfile.TemporaryDirectory(prefix='hokr-verify-') as temporary:
-        for specification in MANIFEST['files']:
+        items = [(specification, chunk) for specification in MANIFEST['files']
+                 for chunk in specification['chunks']]
+
+        def download(item):
+            _, chunk = item
+            assert chunk['name'] in files, chunk['name']
+            remote = files[chunk['name']]
+            verify_remote(remote, chunk)
+            output = Path(temporary) / chunk['name']
+            for attempt in range(4):
+                if run_curl(remote['links']['download'], output) == 0:
+                    return output
+            raise RuntimeError(f'Could not download Zenodo chunk {chunk["name"]}')
+
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            pending = {index:pool.submit(download, item)
+                       for index, item in enumerate(items[:6])}
             digest = hashlib.sha256()
-            for chunk in specification['chunks']:
-                assert chunk['name'] in files, chunk['name']
-                remote = files[chunk['name']]
-                verify_remote(remote, chunk)
-                output = Path(temporary) / 'current-chunk'
-                for attempt in range(4):
-                    if run_curl(remote['links']['download'], output) == 0:
-                        break
-                else:
-                    raise RuntimeError(f'Could not download Zenodo chunk {chunk["name"]}')
+            for index, (specification, chunk) in enumerate(items):
+                output = pending.pop(index).result()
                 chunk_digest = hashlib.sha256()
                 with output.open('rb') as stream:
                     for block in iter(lambda: stream.read(8 * 1024 * 1024), b''):
@@ -116,9 +125,15 @@ def verify_all():
                         if specification['group'] != 'supplement':
                             archive_digest.update(block)
                 assert output.stat().st_size == chunk['bytes'] and chunk_digest.hexdigest() == chunk['sha256'], chunk['name']
+                output.unlink()
                 receipts.append(dict(chunk, zenodo_download_sha256_verified=True))
                 print(f'Zenodo download SHA-256 verified {chunk["name"]}', flush=True)
-            assert digest.hexdigest() == specification['sha256'], specification['name']
+                if chunk is specification['chunks'][-1]:
+                    assert digest.hexdigest() == specification['sha256'], specification['name']
+                    digest = hashlib.sha256()
+                next_index = index + 6
+                if next_index < len(items):
+                    pending[next_index] = pool.submit(download, items[next_index])
     assert archive_digest.hexdigest() == MANIFEST['original_archive_sha256']
     receipt = {'deposition_id':DEPOSITION_ID, 'original_archive_sha256':archive_digest.hexdigest(),
                'chunks':receipts, 'all_zenodo_download_sha256_verified':True}
