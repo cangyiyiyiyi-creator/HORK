@@ -1,0 +1,48 @@
+name: Transfer small HOKR chunks to Zenodo
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hokr-zenodo-small-chunks-25742316
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        group: ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', supplement]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Transfer and check small chunks
+        env:
+          ZENODO_ACCESS_TOKEN: ${{ secrets.HOKR_ZENODO_UPLOAD_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          ASSET_GROUP: ${{ matrix.group }}
+        run: python3 -u scripts/upload_zenodo_chunks.py
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: zenodo-small-chunks-${{ matrix.group }}
+          path: ZENODO_CHUNK_RECEIPT.json
+          retention-days: 14
+  verify:
+    needs: upload
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify every Zenodo chunk and the original archive SHA-256
+        env:
+          ZENODO_ACCESS_TOKEN: ${{ secrets.HOKR_ZENODO_UPLOAD_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          VERIFY_ONLY: 'true'
+        run: python3 -u scripts/upload_zenodo_chunks.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zenodo-chunk-verification-25742316
+          path: ZENODO_CHUNK_VERIFICATION.json
+          retention-days: 14
