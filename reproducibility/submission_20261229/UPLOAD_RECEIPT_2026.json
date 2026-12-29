@@ -1,0 +1,42 @@
+{
+  "release": "https://github.com/cangyiyiyiyi-creator/HORK/releases/tag/hokr-gmd-20261227",
+  "published": true,
+  "verified_assets": [
+    {
+      "file": "HOKR_2026_H1_SUPPLEMENT_20261229.tar.zst",
+      "sha256": "e432824610894d3615f05c1328237fc6f06f1bbb52ff84f5ded0f5b0e62c105a",
+      "url": "https://github.com/cangyiyiyiyi-creator/HORK/releases/download/hokr-gmd-20261227/HOKR_2026_H1_SUPPLEMENT_20261229.tar.zst",
+      "bytes": 446809174
+    },
+    {
+      "file": "SHA256SUMS_2026",
+      "sha256": "dbad225c6538f28018b2f5ef4ca30a298681dc8a4ae187f5920e474228e11b74",
+      "url": "https://github.com/cangyiyiyiyi-creator/HORK/releases/download/hokr-gmd-20261227/SHA256SUMS_2026",
+      "bytes": 107
+    },
+    {
+      "file": "ASSETS_2026.csv",
+      "sha256": "7300b5b6197de76083cd7b0ee5e5c36693d96211ec1b0362254358e2288b9ebf",
+      "url": "https://github.com/cangyiyiyiyi-creator/HORK/releases/download/hokr-gmd-20261227/ASSETS_2026.csv",
+      "bytes": 120060
+    },
+    {
+      "file": "COVERAGE_2026.json",
+      "sha256": "fe1fd83ec6a843a4f8047420065e179bad2f85edc1307664154aac5b86eb7be7",
+      "url": "https://github.com/cangyiyiyiyi-creator/HORK/releases/download/hokr-gmd-20261227/COVERAGE_2026.json",
+      "bytes": 4060
+    },
+    {
+      "file": "ARCHIVE_2026.json",
+      "sha256": "b285aec49c14310a134e77daf0ab47ae691bb536d2be99f2927b765dbe837f05",
+      "url": "https://github.com/cangyiyiyiyi-creator/HORK/releases/download/hokr-gmd-20261227/ARCHIVE_2026.json",
+      "bytes": 181
+    },
+    {
+      "file": "ARCHIVE_AND_ACCESS_CN.md",
+      "sha256": "3c93b81f54ef1d3cd1856326f33a3c148c3529531eb7493d6f61faca985a8199",
+      "url": "https://github.com/cangyiyiyiyi-creator/HORK/releases/download/hokr-gmd-20261227/ARCHIVE_AND_ACCESS_CN.md",
+      "bytes": 6313
+    }
+  ]
+}

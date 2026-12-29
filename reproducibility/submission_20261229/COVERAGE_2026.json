@@ -1,0 +1,140 @@
+{
+  "audit_date": "2026-12-29",
+  "code_commit": "32071b430c56537f47491ad40ab8a6d01f3eac4b",
+  "scope": "2026 H1 main HOKR versus strong U-Net table and saved high-value scores",
+  "frozen_cases": 1028,
+  "scored_rows": 3081,
+  "scored_cases_per_seed": {
+    "0": 1027,
+    "1": 1027,
+    "2": 1027
+  },
+  "distinct_scored_dates": 174,
+  "excluded_frozen_cases": {
+    "0": [
+      {
+        "region": "yrd",
+        "date": "2026-06-22",
+        "donor": "2026-06-27"
+      }
+    ],
+    "1": [
+      {
+        "region": "yrd",
+        "date": "2026-06-22",
+        "donor": "2026-06-27"
+      }
+    ],
+    "2": [
+      {
+        "region": "yrd",
+        "date": "2026-06-22",
+        "donor": "2026-06-27"
+      }
+    ]
+  },
+  "checkpoint_checks": [
+    {
+      "seed": 0,
+      "arm": "unet",
+      "sha256": "1da3a3234bdac18e35edae8482c0b44113a337303662cbc3eeae4560c9f29e64"
+    },
+    {
+      "seed": 0,
+      "arm": "unet_coords",
+      "sha256": "96c7e46c01599ed6ded5601fde689698ef38fc383458a51e86daba7bc8efc6ce"
+    },
+    {
+      "seed": 0,
+      "arm": "cams_hidden",
+      "sha256": "3149c4a6dfe0da8a7d01ecc933befb0ed88c7ea5f1ab3a305f0dd7b003a8984b"
+    },
+    {
+      "seed": 1,
+      "arm": "unet",
+      "sha256": "88d203b22a827d57ebc812c7697be16466df99fb2c13cb786b918000abffa1d8"
+    },
+    {
+      "seed": 1,
+      "arm": "unet_coords",
+      "sha256": "94d7e6dc81f880af2cc16f198e0d3a388ccb791db344455767ec37421a209402"
+    },
+    {
+      "seed": 1,
+      "arm": "cams_hidden",
+      "sha256": "c518a1cdd288c27510b0d525a7eb090f20f088e2d730c224228c8cb87e982b82"
+    },
+    {
+      "seed": 2,
+      "arm": "unet",
+      "sha256": "4196abeffb8d603ac95d64088a4fd50bcf7fde97b0790c73a3374c88a8daa701"
+    },
+    {
+      "seed": 2,
+      "arm": "unet_coords",
+      "sha256": "fc5ad638548f99de5eda86dec7febbe945e94dce4188cade67becc191b03e9ec"
+    },
+    {
+      "seed": 2,
+      "arm": "cams_hidden",
+      "sha256": "8f679da6f30ff584dac1e4296b72c88f35153144218874fff1c45b1bf26d0392"
+    }
+  ],
+  "original_2026_manifest_checks": 11,
+  "macro_checks": [
+    {
+      "seed": 0,
+      "model": "hokr",
+      "macro_log10_mae": 0.12615882994998895,
+      "expected": 0.12615882994998898,
+      "passed": true
+    },
+    {
+      "seed": 0,
+      "model": "strong",
+      "macro_log10_mae": 0.1314404966909347,
+      "expected": 0.13144049669093472,
+      "passed": true
+    },
+    {
+      "seed": 1,
+      "model": "hokr",
+      "macro_log10_mae": 0.12526625138213104,
+      "expected": 0.12526625138213104,
+      "passed": true
+    },
+    {
+      "seed": 1,
+      "model": "strong",
+      "macro_log10_mae": 0.13200991245530166,
+      "expected": 0.13200991245530164,
+      "passed": true
+    },
+    {
+      "seed": 2,
+      "model": "hokr",
+      "macro_log10_mae": 0.12515139477396556,
+      "expected": 0.12515139477396556,
+      "passed": true
+    },
+    {
+      "seed": 2,
+      "model": "strong",
+      "macro_log10_mae": 0.12966973872969204,
+      "expected": 0.12966973872969204,
+      "passed": true
+    }
+  ],
+  "asset_files": 607,
+  "asset_bytes": 1917474727,
+  "prior_release": "https://github.com/cangyiyiyiyi-creator/HORK/releases/tag/hokr-gmd-20261227",
+  "inference_rerun_in_this_audit": false,
+  "input_identity": "Current local grids are checksummed for this supplement. The 2026 historical freeze has no per-grid-file hashes, so grid identity against the historical run is unverified. CAMS daily files match their saved checksum metadata.",
+  "remaining_gaps": [
+    "No version-specific persistent archive DOI has been issued.",
+    "2026 conditional fusion requires l1_seed0_st7200_last.pt, nll_seed0_st7200_last.pt, and STACK_2026.json. These exact files were not found in the local RESEARCH tree.",
+    "Primary point products before gridding and original satellite granules are outside this supplement.",
+    "Separate downstream reuse licences for weights and derived caches have not been selected. Public download has been authorised.",
+    "Forward inference and bootstrap intervals were not rerun in this archive audit."
+  ]
+}

@@ -5,3 +5,5 @@
 变分网络与最优插值适配的参考论文、作者仓库和改动映射保留在 `source/RESEARCH/method_parallel_v1/q1_external_baselines_v4_20261020/METHOD_MAPPING.md`，作者参考代码的原始文件随其 `references/` 保留。第三方参考文件按其各自来源处理，不由本仓库 MIT 声明重新授权。掩膜网络在源码中明确标为 DINCAE 风格适配。
 
 `fusion_kit` 模块中的来源注释保持原样。上游观测产品与课题组派生数据的获取、再分发和引用要求，仍需在数据发布中按实际来源说明。
+
+权重和输入缓存现已通过 GitHub Release 公开下载，无需登录、个人申请或审稿人身份。权利人已授权公开分发；权重与派生缓存的单独下游复用许可证尚未选定。2026 附件和上游 TROPOMI/CAMS 条款的具体覆盖见 `ARCHIVE_AND_ACCESS_CN.md`。

@@ -58,7 +58,9 @@ python -B scripts/check_models.py
 
 ## 完整训练与模型推理所需材料
 
-本次交付是**源码与核心结果复算目录**。原始遥感数据、NPZ/NPY 输入缓存、模型权重和完整预测应通过单独的数据或模型发布渠道提供；本目录保留了它们的样本清单、路径、选中步数和 SHA256。具体需求见 [DATA_AND_ASSETS_CN.md](docs/DATA_AND_ASSETS_CN.md)。
+模型权重、2024–2025 输入缓存、预测和验证结果已发布到 [固定版本 GitHub Release](https://github.com/cangyiyiyiyi-creator/HORK/releases/tag/hokr-gmd-20261227)。2026H1 主比较的网格、历史输入、CAMS 日场和检查点另附 `HOKR_2026_H1_SUPPLEMENT_20261229.tar.zst`。访问条件、各年份覆盖范围及持久归档 DOI 的待补状态见 [归档与访问说明](docs/ARCHIVE_AND_ACCESS_CN.md)。
+
+本目录提供**源码与核心结果复算材料**。大型 NPZ/NPY 输入缓存、模型权重和 2024–2025 验证预测通过上述 Release 提供；源码目录内保留样本清单、路径、选中步数和 SHA256。原始遥感数据的获取及其余图表的资产需求见 [DATA_AND_ASSETS_CN.md](docs/DATA_AND_ASSETS_CN.md)。
 
 `source/` 保留历史目录关系。正式 HOKR 核心与保留的历史来源文件维持原字节，掩膜对照依赖和 F7 从旧探针中单独提取，变更记录见 `provenance/CLEANUP_20261210.json`。历史训练入口依赖外部资产，部分旧工具还保留原机器路径；历史全仓冻结清单不等于本次源码子集的清单。因此请先完成资产恢复及路径迁移，再使用历史训练入口。当前已验证的独立入口是上面的核心结果复算和模型参数检查；未在本次发布中验证端到端重训和全部图表重放。
 

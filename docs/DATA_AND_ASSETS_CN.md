@@ -16,6 +16,8 @@
 | 主比较逐案例误差与物理尺度结果 | 已附，可标准库复算 | `reproducibility/audit_v1/inputs/` |
 | 完整逐像元预测 | 需要单独提供 | 历史评价输出 |
 
+上表的“本目录状态”描述 GitHub 源码目录。2024–2025 检查点、输入缓存和本轮验证预测现已通过 Release 附件发布，2026H1 主比较另有带 SHA-256 的输入附件。各年份与图表的具体归档覆盖、访问方式及剩余缺口见 [归档与访问说明](ARCHIVE_AND_ACCESS_CN.md)。
+
 投稿前归档资产的逐文件路径、大小和 SHA-256 见 `reproducibility/audit_v1/SUBMISSION_ASSET_FILE_MANIFEST.csv`。清单包含 9,368 个文件、27,495,139,879 字节（约 27.5 GB），不包含稿件文件。它只是校验清单，不包含资产本身。可在包含 `RESEARCH/` 目录的工作区根目录运行 `python scripts/verify_submission_assets.py --workspace-root /path/to/workspace`，逐文件核对本地材料。
 
 以 `source/` 为历史工作区根，历史数据代码引用：
