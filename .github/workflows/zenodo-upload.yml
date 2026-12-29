@@ -1,10 +1,15 @@
 name: Transfer frozen HOKR release to Zenodo
 on:
   workflow_dispatch:
+    inputs:
+      groups:
+        description: JSON list of asset groups to transfer
+        required: false
+        default: '["01","02","03","04","05","06","07","08","09","10","11","12","13","supplement","metadata"]'
 permissions:
   contents: read
 concurrency:
-  group: hokr-zenodo-parts-25742316
+  group: hokr-zenodo-parts-25742316-${{ github.run_id }}
   cancel-in-progress: false
 jobs:
   upload:
@@ -12,9 +17,9 @@ jobs:
     timeout-minutes: 330
     strategy:
       fail-fast: false
-      max-parallel: 7
+      max-parallel: 15
       matrix:
-        group: ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', supplement, metadata]
+        group: ${{ fromJSON(inputs.groups) }}
     steps:
       - uses: actions/checkout@v4
       - name: Upload and verify this release asset
@@ -40,6 +45,7 @@ jobs:
           retention-days: 14
   verify:
     needs: upload
+    if: ${{ !inputs.groups || inputs.groups == '["01","02","03","04","05","06","07","08","09","10","11","12","13","supplement","metadata"]' }}
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:

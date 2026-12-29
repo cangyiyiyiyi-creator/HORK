@@ -9,7 +9,7 @@
   "files": {
     ".gitattributes": "8cd9941f707ad43e9b7dfe3590de107017d610d3204eafcfeb43bde7f5a1674a",
     ".github/workflows/verify.yml": "ed0fb4b8d660c6edd4bf0733cfee1e0898e99104e22b73c16fe05eca4c178b2a",
-    ".github/workflows/zenodo-upload.yml": "9690137e1363a44f34f79556dd50bb2d4a68d8aa8c8e3d89e98284008be6e8aa",
+    ".github/workflows/zenodo-upload.yml": "071c21d8fdfe3a1dace9e2a973ceec2f3d24ae61405f7a3febb9877536d251fe",
     ".gitignore": "377ca41c814ff4fdbc359281a6dabfd022eb89c9b10c6edcde79e561221245b7",
     "LICENSE": "e9b5da1ff63ff58dae89e1b51890a0ae3e029a039575d41bde06f103c91ff19e",
     "README.md": "51dce92ab1d02ac7129a7d0875459b35ad2b46752cccbc887df8d8d63b7e4cdd",
